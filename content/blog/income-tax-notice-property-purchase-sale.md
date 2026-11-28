@@ -1,6 +1,6 @@
 ---
 title: "Income Tax Notice on Property Purchase or Sale: Causes, Reply"
-date: '2026-11-21'
+date: '2026-11-28'
 service: income-tax-notices-assessment
 author: CA. Kunal Darwani
 summary: Why buying or selling land or a flat can lead to an income tax notice, what the department checks, and the documents that answer the query.
