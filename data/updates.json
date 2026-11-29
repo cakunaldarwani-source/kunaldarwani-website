@@ -1,6 +1,33 @@
 {
- "updated": "2026-11-28 19:53 IST",
+ "updated": "2026-11-29 19:55 IST",
  "items": [
+  {
+   "title": "Illustrative Format of the Practitioner's Report on Independent Validation of the process adopted for implementation of Ind AS",
+   "link": "https://www.icai.org/post/asb-aasb-ivr",
+   "date": "2026-11-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
+   "link": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html",
+   "date": "2026-11-27",
+   "source": "SEBI",
+   "label": "SEBI Circular",
+   "kind": "circular",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "Clarification on certain media reports regarding Consultation Paper on Strengthening the Governance of Market Infrastructure Institutions (MIIs)",
+   "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/clarification-on-certain-media-reports-regarding-consultation-paper-on-strengthening-the-governance-of-market-infrastructure-institutions-miis-_105978.html",
+   "date": "2026-11-27",
+   "source": "SEBI",
+   "label": "SEBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-11-29"
+  },
   {
    "title": "Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026",
    "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13768&Mode=0",
