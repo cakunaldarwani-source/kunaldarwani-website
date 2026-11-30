@@ -4,7 +4,7 @@ date: 2026-09-07
 service: entity-conversion
 author: CA. Kunal Darwani
 summary: The legal routes for the common conversions, the conditions for keeping them tax-neutral, and practical steps that are easy to miss.
-seo_title: "Convert Proprietorship or Firm to LLP or Company: Tax Conditions"
+seo_title: "Convert Proprietorship or Firm to LLP or Company: Tax Rules"
 meta_description: "Converting a proprietorship, firm or company into an LLP or company is tax-neutral only if Section 47 conditions are met. Legal routes, GST ITC-02, steps."
 keywords:
   - convert proprietorship to private limited company

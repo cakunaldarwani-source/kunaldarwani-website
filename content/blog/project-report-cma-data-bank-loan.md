@@ -4,7 +4,7 @@ date: 2026-09-05
 service: project-finance
 author: CA. Reet Darwani
 summary: The components of a bankable project report, how working capital is assessed from CMA data, the key ratios, and the government schemes worth knowing.
-seo_title: "Project Report and CMA Data for a Bank Loan: What Lenders Check"
+seo_title: "CMA Data & Project Report for Bank Loan: What Banks Check"
 meta_description: "How to prepare a project report and CMA data for a bank loan: contents, the DSCR and other ratios banks check, working capital methods, MSME schemes."
 keywords:
   - project report for bank loan

@@ -1,5 +1,6 @@
 ---
 title: "GST Registration Amendment in REG-14: What Changed in 2026"
+seo_title: "GST REG-14 Meaning: Amendment of Core Fields in 2026"
 date: '2026-11-20'
 service: gst-registration
 author: CA. Kunal Darwani

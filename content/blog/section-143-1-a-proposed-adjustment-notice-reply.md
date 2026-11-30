@@ -1,5 +1,6 @@
 ---
 title: "Section 143(1)(a) Notice: What It Means and How to Reply"
+seo_title: "Proposed Adjustment u/s 143(1)(a): Meaning & How to Reply"
 date: '2026-11-21'
 service: income-tax-notices-assessment
 author: CA. Kunal Darwani

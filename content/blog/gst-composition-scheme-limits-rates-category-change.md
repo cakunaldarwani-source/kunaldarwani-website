@@ -1,5 +1,6 @@
 ---
 title: "GST Composition Scheme 2026: Limits, Rates and the New Categories"
+seo_title: "GST Composition Scheme 2026: ₹1.5 Cr Limit, 1%/5%/6% Rates"
 date: '2026-11-17'
 service: gst-returns
 author: CA. Kunal Darwani

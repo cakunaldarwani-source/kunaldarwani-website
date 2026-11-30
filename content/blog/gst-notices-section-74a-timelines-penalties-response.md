@@ -4,7 +4,7 @@ date: 2026-09-12
 service: gst-notices-advisory
 author: CA. Kunal Darwani
 summary: How the demand provisions changed from FY 2024-25, the stages of a GST dispute, and practical steps for a strong reply.
-seo_title: "GST Notice under Section 74A: Time Limits, Penalty and Reply"
+seo_title: "Section 74A GST Notice: Time Limit, Penalty & How to Reply"
 meta_description: "Section 74A governs GST demands from FY 2024-25: notice within 42 months, order within 12 months, penalty of 10% or 100% of tax. How to reply online."
 keywords:
   - "section 74A GST notice"

@@ -4,7 +4,7 @@ date: 2026-09-14
 service: tds-compliance
 author: CA. Kunal Darwani
 summary: How the TDS provisions are now organised, the deposit and filing cycle, the costs of default and practical controls for businesses.
-seo_title: "TDS Section 393, Income-tax Act 2025: What Deductors Must Do"
+seo_title: "Section 393 Income-tax Act 2025: TDS Guide for Deductors"
 meta_description: "TDS under the Income-tax Act, 2025: Section 393 for non-salary payments, Section 392 for salary, new Forms 138, 140 and 144, due dates and default costs."
 keywords:
   - TDS section 393 Income-tax Act 2025

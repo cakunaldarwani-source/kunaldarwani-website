@@ -1,5 +1,6 @@
 ---
 title: "Belated and Revised ITR AY 2026-27: Last Dates, Fees and Limits"
+seo_title: "Finance Act 2026 Revised Return: AY 2026-27 Last Date & Fee"
 date: '2026-10-05'
 service: income-tax-return
 author: CA. Kunal Darwani

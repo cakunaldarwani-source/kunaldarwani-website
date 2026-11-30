@@ -4,7 +4,7 @@ date: 2026-10-01
 service: proprietorship-msme-huf
 author: CA. Kunal Darwani
 summary: The revised MSME thresholds, why buyers now care whether you hold Udyam registration, and how a Hindu Undivided Family can be used legitimately.
-seo_title: "Udyam Registration for Proprietors: 45-Day Rule and MSME Limits"
+seo_title: "Udyam Registration: 45-Day Rule, HUF and MSME Limits"
 meta_description: "Udyam registration for a proprietorship: MSME limits from 1 April 2025, the 45-day payment rule and buyer tax disallowance, and when an HUF makes sense."
 keywords:
   - Udyam registration for proprietorship

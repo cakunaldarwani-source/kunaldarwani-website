@@ -1,5 +1,6 @@
 ---
 title: "GST Registration for E-commerce Sellers: Rule 14B Explained"
+seo_title: "Rule 14B GST Registration for E-commerce Sellers Explained"
 date: '2026-11-03'
 service: gst-registration
 author: CA. Kunal Darwani

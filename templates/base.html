@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{% if page_title %}{{ page_title }} | {% endif %}{{ site.firm_name }}, {{ site.firm_type }}</title>
+<title>{% if page_title %}{{ page_title }}{% if page_title|length <= 33 %} | {{ site.firm_name }}{% endif %}{% else %}{{ site.firm_name }}, {{ site.firm_type }}{% endif %}</title>
 <meta name="description" content="{{ description or (site.firm_name ~ ', Chartered Accountants, Agra. Income tax, GST, audit, company law, accounting and foreign accounting outsourcing.') }}">
 <link rel="canonical" href="{{ canonical }}">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">

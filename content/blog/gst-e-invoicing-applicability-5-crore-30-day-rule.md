@@ -1,5 +1,6 @@
 ---
 title: "GST e-invoicing applicability: ₹5 crore limit and 30-day rule"
+seo_title: "E-Invoicing Applicability 2026: ₹5 Crore Limit & 30-Day Rule"
 date: '2026-10-13'
 service: gst-returns
 author: CA. Kunal Darwani

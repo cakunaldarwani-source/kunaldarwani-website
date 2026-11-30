@@ -4,7 +4,7 @@ date: 2026-09-23
 service: pf-esi-registration
 author: CA. Reet Darwani
 summary: The Labour Codes have been in force since 21 November 2025. This article explains the 50% wage rule, contribution rates and the practical steps for payroll.
-seo_title: "PF and ESI Under the Labour Codes: New Wage Definition Explained"
+seo_title: "PF & ESI in Salary under New Labour Codes: Wages, 50% Rule"
 meta_description: "How the Labour Codes in force from 21 November 2025 change PF and ESI: the 50% wage rule, contribution rates, wage ceilings, gratuity and due dates."
 keywords:
   - PF ESI under labour codes
