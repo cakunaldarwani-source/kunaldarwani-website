@@ -49,10 +49,8 @@
 </section>
 
 <section class="band enq-section" id="query">
-  <div class="wrap narrow">
-    <h2>Send a query</h2>
-    <p>Share a few details and the firm will respond during office hours.</p>
-    {% set enq_page = "/chartered-accountants-in-agra.html" %}{% set enq_service = None %}{% include "_enquiry.html" %}
+  <div class="wrap">
+    {% set enq_page = "/chartered-accountants-in-agra.html" %}{% set enq_service = None %}{% set enq_heading = "Send a query" %}{% set enq_intro = "For income tax, GST, audit, company law or accounting work, share a few details and the firm will respond during office hours." %}{% include "_enquiry_panel.html" %}
   </div>
 </section>
 {% endblock %}

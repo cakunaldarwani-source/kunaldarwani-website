@@ -27,11 +27,9 @@
     </div>
   </div>
 </section>
-<section class="band" id="query">
-  <div class="wrap narrow">
-    <h2>Send a query</h2>
-    <p>Share a few details and your query. The firm will respond during office hours.</p>
-    {% set enq_page = "/contact.html" %}{% set enq_service = None %}{% include "_enquiry.html" %}
+<section class="band enq-section" id="query">
+  <div class="wrap">
+    {% set enq_page = "/contact.html" %}{% set enq_service = None %}{% set enq_heading = "Send a query" %}{% set enq_intro = "Share a few details and your query. The firm will respond during office hours." %}{% include "_enquiry_panel.html" %}
   </div>
 </section>
 {% endblock %}

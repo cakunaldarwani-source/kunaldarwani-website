@@ -43,10 +43,8 @@
 </section>
 
 <section class="band enq-section" id="query">
-  <div class="wrap narrow">
-    <h2>Send a query about {{ s.short or s.title }}</h2>
-    <p>Share a few details and the firm will respond during office hours ({{ site.hours }}).</p>
-    {% set enq_page = "/services/" ~ s.slug ~ ".html" %}{% set enq_service = s.slug %}{% include "_enquiry.html" %}
+  <div class="wrap">
+    {% set enq_page = "/services/" ~ s.slug ~ ".html" %}{% set enq_service = s.slug %}{% set enq_heading = "Send a query about " ~ (s.short or s.title) %}{% set enq_intro = "Tell the firm what you need help with. " ~ (s.short or s.title) ~ " is already selected in the form; you can add other topics too." %}{% include "_enquiry_panel.html" %}
   </div>
 </section>
 
