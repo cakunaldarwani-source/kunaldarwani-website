@@ -232,10 +232,20 @@ address { font-style: normal; }
 .f-meta { color: var(--muted); font-size: .85rem; }
 .footer-legal { border-top: 1px solid var(--rule); margin-top: var(--s5); padding-top: var(--s4); color: var(--muted); font-size: .8rem; }
 
-/* Disclaimer gate */
-.gate { position: fixed; inset: 0; z-index: 100; background: rgba(20, 38, 64, .45); backdrop-filter: blur(3px); display: grid; place-items: center; padding: 16px; }
-.gate-card { background: var(--sheet); color: var(--ink); max-width: 36rem; width: 100%; max-height: 90vh; overflow-y: auto; padding: var(--s6); border-radius: 14px; border-top: 4px solid var(--blue); font-size: .95rem; box-shadow: 0 20px 50px rgba(20, 38, 64, .25); }
-.gate-actions { display: flex; gap: var(--s3); flex-wrap: wrap; margin-top: var(--s4); }
+/* Disclaimer bar (non-blocking) */
+.gate-bar { position: fixed; left: 12px; right: 84px; bottom: 12px; z-index: 90; display: flex; align-items: center; gap: var(--s4); background: var(--sheet); color: var(--ink); border: 1px solid var(--rule); border-left: 4px solid var(--blue); border-radius: 10px; padding: 10px 14px; font-size: .82rem; line-height: 1.45; box-shadow: 0 10px 28px rgba(20, 38, 64, .18); max-width: 52rem; }
+.gate-bar[hidden] { display: none; }
+.gate-bar p { margin: 0; }
+.gate-bar a { color: var(--blue); }
+.gate-bar .btn { flex: none; }
+@media (max-width: 600px) { .gate-bar { font-size: .76rem; padding: 8px 10px; gap: 10px; } }
+/* Enquiry form on articles and service pages */
+.enq-section { scroll-margin-top: 80px; }
+.enq-section .query-form { max-width: 34rem; }
+.enq-section h2 { margin-bottom: var(--s2); }
+.enq-jump { margin-top: var(--s3); font-size: .95rem; }
+.enq-jump a { color: var(--blue); font-weight: 500; }
+.agra-office { margin-top: var(--s2); font-size: .92rem; color: var(--muted); }
 
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
 

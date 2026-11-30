@@ -1,12 +1,13 @@
 (function () {
-  // Disclaimer gate (ICAI practice): shown once per browser session until the visitor agrees.
+  // Disclaimer bar (ICAI): a non-blocking notice at the foot of the screen, shown until the visitor
+  // closes it. It no longer covers the page, so visitors from search can read what they came for.
   var gate = document.getElementById('gate');
   var agreed = false;
-  try { agreed = sessionStorage.getItem('kdco-agree') === '1'; } catch (e) {}
+  try { agreed = localStorage.getItem('kdco-agree') === '1' || sessionStorage.getItem('kdco-agree') === '1'; } catch (e) {}
   if (gate && !agreed) {
     gate.hidden = false;
     document.getElementById('gate-agree').addEventListener('click', function () {
-      try { sessionStorage.setItem('kdco-agree', '1'); } catch (e) {}
+      try { localStorage.setItem('kdco-agree', '1'); } catch (e) {}
       gate.hidden = true;
     });
   }
@@ -148,7 +149,7 @@
       if (d.length > 10) d = d.replace(/^(91|0)/, "");
       phone.value = d.slice(0, 10);
     });
-    var preset = new URLSearchParams(location.search).get("service");
+    var preset = new URLSearchParams(location.search).get("service") || form.dataset.service;
     if (preset) { var hit = data.items.filter(function (i) { return i.s === preset; })[0]; if (hit) sel.push(hit); }
     paint();
 

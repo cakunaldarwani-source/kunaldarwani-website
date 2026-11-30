@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> / Chartered Accountants in Agra</p>
+    <h1>Chartered Accountants in Agra</h1>
+    <p class="lede">{{ site.firm_name }}, Chartered Accountants, practises from Tajganj, Agra. The firm handles income tax, GST, audit, company law and accounting work for individuals, proprietors, firms, LLPs and companies in Agra and elsewhere in India.</p>
+    <p class="agra-office"><a href="#query">Send a query &darr;</a> &middot; <a href="tel:{{ site.phones[0]|replace(' ','') }}">{{ site.phones[0] }}</a></p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap svc-layout">
+    <div class="svc-main prose">
+      <h2>The office in Agra</h2>
+      <p>The firm's office is at {{ site.address_lines|join(', ') }}. It is open {{ site.hours }}. Clients in Agra can meet the partners at the office; clients elsewhere usually work with the firm by e-mail, phone and video call, with documents shared online.</p>
+      <p>The partners are <a href="partners.html#kunal-darwani">CA. Kunal Darwani</a> (FCA, DISA) and <a href="partners.html#reet-darwani">CA. Reet Darwani</a> (FCA, M.Com), both Fellow Members of the Institute of Chartered Accountants of India.</p>
+
+      <h2>Services available from the Agra office</h2>
+      {% for c in categories if c.services %}
+      <h3>{{ c.name }}</h3>
+      <ul>{% for s in c.services %}<li><a href="services/{{ s.slug }}.html">{{ s.title }}</a> &ndash; {{ s.summary }}</li>{% endfor %}</ul>
+      {% endfor %}
+
+      <h2>Common questions from businesses in Agra</h2>
+      <div class="faq">
+        {% for f in faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a|safe }}</p></details>
+        {% endfor %}
+      </div>
+    </div>
+    <aside class="svc-side">
+      <div class="side-box">
+        <h2>Office</h2>
+        <address>{% for l in site.address_lines %}{{ l }}<br>{% endfor %}</address>
+        <p><a class="text-link" href="{{ site.map_url }}" rel="noopener">Open in Google Maps &rarr;</a></p>
+        <p>{{ site.hours }}</p>
+      </div>
+      <div class="side-box side-contact">
+        <h2>Enquiries</h2>
+        <p>{% for ph in site.phones %}{{ ph }}<br>{% endfor %}{{ site.email }}</p>
+        <a class="btn btn-small" href="#query">Send a query</a>
+      </div>
+      <div class="side-box">
+        <h2>Due dates</h2>
+        <p>See the <a href="compliance-calendar.html">compliance calendar</a> for income tax, GST, TDS and ROC due dates.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="band enq-section" id="query">
+  <div class="wrap narrow">
+    <h2>Send a query</h2>
+    <p>Share a few details and the firm will respond during office hours.</p>
+    {% set enq_page = "/chartered-accountants-in-agra.html" %}{% set enq_service = None %}{% include "_enquiry.html" %}
+  </div>
+</section>
+{% endblock %}

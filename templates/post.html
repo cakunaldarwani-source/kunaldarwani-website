@@ -6,6 +6,7 @@
     <p class="crumbs"><a href="../index.html">Home</a> / <a href="index.html">Knowledge Centre</a></p>
     <h1>{{ p.title }}</h1>
     <p class="meta"><time datetime="{{ p.date }}">{{ p.date_human }}</time> &middot; {{ p.reading_minutes }} min read{% if p.author %} &middot; {% if p.author_slug %}<a href="../partners.html#{{ p.author_slug }}" rel="author">{{ p.author }}</a>{% else %}{{ p.author }}{% endif %}{% endif %}</p>
+    <p class="enq-jump"><a href="#query">Have a query on this topic? Send it to the firm &darr;</a></p>
   </div>
 </section>
 <section class="band">
@@ -18,9 +19,11 @@
       {% endfor %}
     </div>
     {% endif %}
-    <aside class="query-box">
-      <p><strong>Have a query on this topic?</strong> <a href="../contact.html#query">Send a query</a> or <a href="https://wa.me/{{ site.whatsapp }}?text={{ ('Hello, I have a query regarding ' ~ p.title ~ '.')|urlencode }}" target="_blank" rel="noopener">chat on WhatsApp</a>.</p>
-    </aside>
+    <section class="enq-section query-box" id="query">
+      <h2>Have a query on this topic?</h2>
+      <p>Send your details and the firm will respond during office hours. You can also <a href="https://wa.me/{{ site.whatsapp }}?text={{ ('Hello, I have a query regarding ' ~ p.title ~ '.')|urlencode }}" target="_blank" rel="noopener">chat on WhatsApp</a> or call {{ site.phones[0] }}.</p>
+      {% set enq_page = "/blog/" ~ p.slug ~ ".html" %}{% set enq_service = p.service %}{% include "_enquiry.html" %}
+    </section>
     <aside class="post-foot">
       {% if p.service_obj %}<p>Related service: <a href="../services/{{ p.service_obj.slug }}.html">{{ p.service_obj.title }}</a></p>{% endif %}
       {% if p.related %}<p><strong>Related reading</strong></p>

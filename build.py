@@ -97,8 +97,10 @@ def main():
     pages = {p.stem: parse_md(p) for p in (ROOT / "content/pages").glob("*.md")}
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
+    enq = load_json("enquiry.json")
+    enq_json = json.dumps({k: enq[k] for k in ("other", "popular", "items")}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     env.globals.update(site=site, categories=cats, year=dt.date.today().year,
-                       build_date=dt.date.today().isoformat())
+                       build_date=dt.date.today().isoformat(), enq_json=enq_json)
 
     if DIST.exists():
         shutil.rmtree(DIST)
@@ -206,9 +208,16 @@ def main():
     render("partners.html", "partners.html", page_title="Partners", nav="partners")
     render("calendar.html", "compliance-calendar.html", compliance=compliance,
            page_title="Compliance Calendar", nav="calendar")
-    enq = load_json("enquiry.json")
-    enq_json = json.dumps({k: enq[k] for k in ("other", "popular", "items")}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    render("contact.html", "contact.html", page_title="Contact", nav="contact", enq_json=enq_json)
+    render("contact.html", "contact.html", page_title="Contact", nav="contact")
+    agra = load_json("agra.json")
+    agra_faq = {"@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", f["a"])}}
+        for f in agra["faq"]]}
+    render("agra.html", "chartered-accountants-in-agra.html", faq=agra["faq"], extra_schema=[agra_faq],
+           page_title="Chartered Accountants in Agra – Income Tax, GST, Audit",
+           description=("Kunal Darwani & Company, Chartered Accountants, Tajganj, Agra: income tax returns, GST, "
+                        "tax and statutory audit, company law and accounting. Office address, hours and how to send a query."),
+           nav="agra")
     render("careers.html", "careers.html", page_title="Careers",
            description="Careers at Kunal Darwani & Company, Chartered Accountants, Agra. Apply for articleship, CA, accounts and tax roles.", nav="careers")
     art = load_json("articleship.json")

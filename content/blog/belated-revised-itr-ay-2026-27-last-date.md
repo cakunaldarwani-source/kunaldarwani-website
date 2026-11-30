@@ -1,11 +1,11 @@
 ---
 title: "Belated and Revised ITR AY 2026-27: Last Dates, Fees and Limits"
-seo_title: "Finance Act 2026 Revised Return: AY 2026-27 Last Date & Fee"
+seo_title: "Finance Act 2026 Revised Return: Last Date Now 31 March 2027"
 date: '2026-10-05'
 service: income-tax-return
 author: CA. Kunal Darwani
 summary: The last date for a belated ITR for AY 2026-27 is 31 December 2026, while revised returns can now be filed till 31 March 2027.
-meta_description: "Belated ITR for AY 2026-27 can be filed till 31 December 2026; revised ITR till 31 March 2027 after Finance Act 2026, with a fee for late revisions."
+meta_description: "Finance Act 2026 extends the revised return date for AY 2026-27 to 31 March 2027. Belated ITR still closes 31 December 2026. Fee of ₹1,000 or ₹5,000 explained."
 keywords: ["belated return last date AY 2026-27", "revised return last date AY 2026-27", "section 139(4) belated ITR", "section 139(5) revised return Finance Act 2026", "section 234-I fee revised return"]
 faq:
   - q: "Can a belated return for AY 2026-27 be revised?"

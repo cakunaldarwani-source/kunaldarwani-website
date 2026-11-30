@@ -5,6 +5,7 @@
     <p class="crumbs"><a href="../index.html">Home</a> / <a href="index.html">Services</a> / {% for c in categories if c.slug == s.category %}<a href="index.html#{{ c.slug }}">{{ c.name }}</a>{% endfor %}</p>
     <h1>{{ s.title }}</h1>
     <p class="lede">{{ s.summary }}</p>
+    <p class="agra-office">{{ s.title }} for clients in Agra and across India, from the firm's office at Tajganj, Agra. <a href="#query">Send a query &darr;</a></p>
   </div>
 </section>
 
@@ -35,9 +36,17 @@
       <div class="side-box side-contact">
         <h2>Enquiries</h2>
         <p>{% for ph in site.phones %}{{ ph }}<br>{% endfor %}{{ site.email }}</p>
-        <a class="btn btn-small" href="../contact.html">Office details</a>
+        <a class="btn btn-small" href="#query">Send a query</a>
       </div>
     </aside>
+  </div>
+</section>
+
+<section class="band enq-section" id="query">
+  <div class="wrap narrow">
+    <h2>Send a query about {{ s.short or s.title }}</h2>
+    <p>Share a few details and the firm will respond during office hours ({{ site.hours }}).</p>
+    {% set enq_page = "/services/" ~ s.slug ~ ".html" %}{% set enq_service = s.slug %}{% include "_enquiry.html" %}
   </div>
 </section>
 
