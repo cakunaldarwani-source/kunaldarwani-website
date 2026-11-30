@@ -99,7 +99,9 @@ def main():
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
     enq = load_json("enquiry.json")
     enq_json = json.dumps({k: enq[k] for k in ("other", "popular", "items")}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    env.globals.update(site=site, categories=cats, year=dt.date.today().year,
+    import hashlib  # cache-busting: links change whenever the CSS/JS changes, so visitors never get a stale stylesheet
+    asset_v = hashlib.md5(b"".join((ROOT / "static" / f).read_bytes() for f in ("css/site.css", "js/site.js"))).hexdigest()[:8]
+    env.globals.update(site=site, categories=cats, year=dt.date.today().year, asset_v=asset_v,
                        build_date=dt.date.today().isoformat(), enq_json=enq_json)
 
     if DIST.exists():
