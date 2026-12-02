@@ -1,6 +1,51 @@
 {
- "updated": "2026-11-30 22:42 IST",
+ "updated": "2026-12-02 05:34 IST",
  "items": [
+  {
+   "title": "Sources of Variation in India’s Foreign Exchange Reserves during April-September 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64094",
+   "date": "2026-12-01",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "title": "RBI – Digital Payments Index for March 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64090",
+   "date": "2026-12-01",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "title": "Change of Name of Andhra Pradesh Regional Office to Amaravati Regional Office",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64087",
+   "date": "2026-12-01",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "title": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+   "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
+   "date": "2026-12-01",
+   "source": "SEBI",
+   "label": "SEBI Circular",
+   "kind": "circular",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "title": "Shri Santosh Kumar Shukla takes charge as Executive Director, SEBI",
+   "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/shri-santosh-kumar-shukla-takes-charge-as-executive-director-sebi_106020.html",
+   "date": "2026-12-01",
+   "source": "SEBI",
+   "label": "SEBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-02"
+  },
   {
    "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
    "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
@@ -1526,33 +1571,6 @@
    "title": "Schedule of Intermediate & Foundation Examinations, January 2027.",
    "link": "https://resource.cdn.icai.org/94359exam-aps6372-stu-iff-jan2027.pdf",
    "date": "2026-09-23",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-10-03"
-  },
-  {
-   "title": "Commencement of Live Virtual Classes for the students of CA Foundation course appearing in January 2027 Examination.",
-   "link": "https://resource.cdn.icai.org/94127bos-aps6134-fnd-lvc-jan2027.pdf",
-   "date": "2026-09-02",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-10-03"
-  },
-  {
-   "title": "Resignation by CA. Madhukar Narayan Hiregange, FCA from the membership of the Central Council of ICAI",
-   "link": "https://resource.cdn.icai.org/94135council020926.pdf",
-   "date": "2026-09-02",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-10-03"
-  },
-  {
-   "title": "Observations of the candidates on the question papers of CA Intermediate and Foundation Examinations - September 2026.",
-   "link": "https://www.icai.org/post/exam-observation-01092026",
-   "date": "2026-09-01",
    "source": "ICAI",
    "label": "ICAI Announcement",
    "kind": "news",
