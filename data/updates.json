@@ -1,6 +1,123 @@
 {
- "updated": "2026-12-03 10:51 IST",
+ "updated": "2026-12-04 11:39 IST",
  "items": [
+  {
+   "title": "Standing Liquidity Facility for Primary Dealers",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Liquidity Adjustment Facility- Change in rates",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Statement on Developmental and Regulatory Policies December 4, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64118",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Governor’s Statement, December 4, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Monetary Policy Statement, 2026-27 Resolution of the Monetary Policy Committee December 2 to 4, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
+   "date": "2026-12-03",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+   "date": "2026-12-03",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "RBI issues ‘Guidance on Regulatory Principles for Model Risk Management, 2026’",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64113",
+   "date": "2026-12-03",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "RBI issues Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 on Voluntary transition of Small Finance Banks to Universal Banks",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64112",
+   "date": "2026-12-03",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Transparency in Cross-border and FX Transactions: Disclosure by ADs",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64111",
+   "date": "2026-12-03",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Review of Framework related to exit offer in case of change in sponsor for REITs​",
+   "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
+   "date": "2026-12-03",
+   "source": "SEBI",
+   "label": "SEBI Circular",
+   "kind": "circular",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor f…",
+   "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html",
+   "date": "2026-12-03",
+   "source": "SEBI",
+   "label": "SEBI Circular",
+   "kind": "circular",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)",
+   "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html",
+   "date": "2026-12-03",
+   "source": "SEBI",
+   "label": "SEBI Circular",
+   "kind": "circular",
+   "first_seen": "2026-12-04"
+  },
   {
    "title": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
