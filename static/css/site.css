@@ -557,3 +557,15 @@ address { font-style: normal; }
 .post-byline .meta { margin: 2px 0 0; }
 .partner-photo img { object-fit: cover; border-radius: 8px; }
 .partner-mini img { object-fit: cover; border-radius: 8px; }
+
+/* Justified body text: blog posts, embedded articles, partner bios.
+   Hyphenation keeps word spacing even so justified lines don't open wide gaps. */
+.prose p, .prose li, .prose blockquote, .partner-body > p {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  hyphenate-limit-chars: 6 3 3;
+  overflow-wrap: break-word;
+}
+.prose td p, .prose th p { text-align: left; hyphens: manual; }
