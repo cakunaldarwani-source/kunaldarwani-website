@@ -12,20 +12,29 @@
       <p class="meta"><time datetime="{{ p.date }}">{{ p.date_human }}</time> &middot; {{ p.reading_minutes }} min read{% if p.author %} &middot; {% if p.author_slug %}<a href="../partners.html#{{ p.author_slug }}" rel="author">{{ p.author }}</a>{% else %}{{ p.author }}{% endif %}{% endif %}</p>
       <p class="enq-jump"><a href="#query">Have a query on this topic? Send it to the firm &darr;</a></p>
     </div>
-    <aside class="glance" aria-label="Article at a glance">
-      <p class="rail-label">At a glance</p>
-      <dl>
-        <div><dt>Topic</dt><dd>{% if p.service_obj %}<a href="../services/{{ p.service_obj.slug }}.html">{{ p.service_obj.title }}</a>{% else %}{{ p.topic }}{% endif %}</dd></div>
-        <div><dt>Published</dt><dd>{{ p.date_human }}</dd></div>
-        {% if p.updated and p.updated|string != p.date|string %}<div><dt>Updated</dt><dd>{{ p.updated }}</dd></div>{% endif %}
-        <div><dt>Reading time</dt><dd>{{ p.reading_minutes }} minutes</dd></div>
-        <div><dt>Covers</dt><dd>{{ p.toc|length }} sections{% if p.faq %} &middot; {{ p.faq|length }} FAQs{% endif %}</dd></div>
-      </dl>
-      <div class="glance-go">
-        {% if p.toc %}<a class="btn btn-small" href="#{{ p.toc[0].id }}">Start reading</a>{% endif %}
-        {% if p.faq %}<a class="btn btn-small btn-ghost" href="#faq">FAQs</a>{% endif %}
+    {% if p.faq %}
+    <aside class="qa" aria-label="Quick answers from this article" data-qa>
+      <div class="qa-top">
+        <p class="qa-label"><span class="qa-mark" aria-hidden="true">?</span>Quick answers</p>
+        <p class="qa-count"><span data-qa-n>1</span> / {{ p.faq|length }}</p>
       </div>
+      <div class="qa-stack">
+        {% for f in p.faq %}<div class="qa-slide{% if loop.first %} is-on{% endif %}"{% if not loop.first %} aria-hidden="true"{% endif %}>
+          <p class="qa-q">{{ f.q }}</p>
+          <p class="qa-a">{{ f.a }}</p>
+        </div>
+        {% endfor %}
+      </div>
+      <div class="qa-nav">
+        <div class="qa-dots">{% for f in p.faq %}<button type="button" data-qa-go="{{ loop.index0 }}" aria-label="Question {{ loop.index }}"{% if loop.first %} class="is-on"{% endif %}></button>{% endfor %}</div>
+        <div class="qa-arrows">
+          <button type="button" data-qa-step="-1" aria-label="Previous question">&larr;</button>
+          <button type="button" data-qa-step="1" aria-label="Next question">&rarr;</button>
+        </div>
+      </div>
+      <a class="qa-more" href="#faq">All questions in this article &darr;</a>
     </aside>
+    {% endif %}
   </div>
 </section>
 

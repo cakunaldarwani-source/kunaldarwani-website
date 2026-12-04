@@ -517,3 +517,28 @@ address { font-style: normal; }
 @media (max-width: 860px) {
   .glance { display: none; }
 }
+
+/* Quick answers card (article header) */
+.qa { grid-column: 3; position: relative; overflow: hidden; background: linear-gradient(160deg, #163a68 0%, var(--blue-deep) 55%, #0b2647 100%); color: #e6edf7; border-radius: 14px; padding: var(--s5); box-shadow: 0 10px 30px rgba(15, 53, 99, .28); }
+.qa::before { content: "\201C"; position: absolute; right: -.9rem; top: -1.4rem; font: 700 11rem/1 var(--font-display); color: rgba(214, 168, 84, .14); pointer-events: none; }
+.qa::after { content: ""; position: absolute; right: -60px; bottom: -60px; width: 160px; height: 160px; border-radius: 50%; border: 1px solid rgba(214, 168, 84, .35); pointer-events: none; }
+.qa-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--s3); position: relative; }
+.qa-label { display: flex; align-items: center; gap: var(--s2); margin: 0; font: 500 .72rem/1 var(--font-mono); text-transform: uppercase; letter-spacing: .1em; color: #d6a854; }
+.qa-mark { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #d6a854; color: var(--blue-deep); font: 700 .8rem/1 var(--font-display); }
+.qa-count { margin: 0; font: 500 .75rem var(--font-mono); color: #9fb2cc; }
+.qa-stack { display: grid; position: relative; }
+.qa-slide { grid-area: 1 / 1; opacity: 0; visibility: hidden; transform: translateY(6px); transition: opacity .3s, transform .3s, visibility .3s; }
+.qa-slide.is-on { opacity: 1; visibility: visible; transform: none; }
+.qa-q { font: 600 1.08rem/1.35 var(--font-display); color: #fff; margin: 0 0 var(--s2); }
+.qa-a { font-size: .86rem; line-height: 1.55; color: #c9d6e8; margin: 0; }
+.qa-nav { display: flex; justify-content: space-between; align-items: center; margin-top: var(--s4); position: relative; }
+.qa-dots { display: flex; gap: 6px; }
+.qa-dots button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 999px; background: rgba(255, 255, 255, .28); cursor: pointer; transition: width .2s, background .2s; }
+.qa-dots button.is-on { width: 22px; background: #d6a854; }
+.qa-arrows { display: flex; gap: 6px; }
+.qa-arrows button { width: 32px; height: 32px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .3); background: transparent; color: #fff; cursor: pointer; font-size: .95rem; transition: background .15s, border-color .15s; }
+.qa-arrows button:hover { background: #d6a854; border-color: #d6a854; color: var(--blue-deep); }
+.qa-more { display: inline-block; margin-top: var(--s3); font-size: .8rem; color: #d6a854; position: relative; }
+.qa-more:hover { color: #fff; }
+@media (max-width: 1179px) { .qa { grid-column: 2; } }
+@media (max-width: 860px) { .qa { grid-column: 1; margin-top: var(--s5); } }

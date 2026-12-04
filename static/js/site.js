@@ -224,3 +224,18 @@
   }, { rootMargin: '-90px 0px -70% 0px' });
   heads.forEach(function (h) { io.observe(h); });
 })();
+
+// Quick answers card in the article header: step through the article's FAQs
+(function () {
+  document.querySelectorAll('[data-qa]').forEach(function (box) {
+    var slides = box.querySelectorAll('.qa-slide'), dots = box.querySelectorAll('[data-qa-go]'), num = box.querySelector('[data-qa-n]'), i = 0;
+    function show(k) {
+      i = (k + slides.length) % slides.length;
+      slides.forEach(function (s, n) { s.classList.toggle('is-on', n === i); s.setAttribute('aria-hidden', n === i ? 'false' : 'true'); });
+      dots.forEach(function (d, n) { d.classList.toggle('is-on', n === i); });
+      if (num) num.textContent = i + 1;
+    }
+    box.querySelectorAll('[data-qa-step]').forEach(function (b) { b.addEventListener('click', function () { show(i + (+b.getAttribute('data-qa-step'))); }); });
+    dots.forEach(function (d) { d.addEventListener('click', function () { show(+d.getAttribute('data-qa-go')); }); });
+  });
+})();
