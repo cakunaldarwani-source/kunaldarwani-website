@@ -20,6 +20,8 @@
           <div><dt>Qualifications</dt><dd>{{ p.qualifications }}</dd></div>
         </dl>
         <p>{{ p.bio }}</p>
+        {% if p.certifications %}<h3>ICAI certifications</h3>
+        <ul>{% for c in p.certifications %}<li>{{ c }}</li>{% endfor %}</ul>{% endif %}
         <h3>Areas of work</h3>
         <ul>{% for a in p.areas %}<li>{{ a }}</li>{% endfor %}</ul>
       </div>
