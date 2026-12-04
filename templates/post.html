@@ -9,7 +9,18 @@
       <p class="post-kicker"><span class="tag">{{ p.topic }}</span> Knowledge Centre</p>
       <h1>{{ p.title }}</h1>
       {% if p.summary %}<p class="post-lede">{{ p.summary }}</p>{% endif %}
-      <p class="meta"><time datetime="{{ p.date }}">{{ p.date_human }}</time> &middot; {{ p.reading_minutes }} min read{% if p.author %} &middot; {% if p.author_slug %}<a href="../partners.html#{{ p.author_slug }}" rel="author">{{ p.author }}</a>{% else %}{{ p.author }}{% endif %}{% endif %}</p>
+      {% if author_obj %}
+      <div class="post-byline">
+        {% if author_obj.photo %}<img src="../{{ author_obj.photo }}" alt="{{ author_obj.name }}" width="64" height="64">{% else %}<span class="author-init" aria-hidden="true">{{ author_obj.initials }}</span>{% endif %}
+        <div>
+          <p class="byline-name">By <a href="../partners.html#{{ author_obj.slug }}" rel="author">{{ author_obj.name }}</a></p>
+          <p class="byline-q">{{ author_obj.designation }}, {{ site.firm_name }}{% if author_obj.qualifications %} &middot; {{ author_obj.qualifications }}{% endif %}</p>
+          <p class="meta"><time datetime="{{ p.date }}">{{ p.date_human }}</time> &middot; {{ p.reading_minutes }} min read</p>
+        </div>
+      </div>
+      {% else %}
+      <p class="meta"><time datetime="{{ p.date }}">{{ p.date_human }}</time> &middot; {{ p.reading_minutes }} min read{% if p.author %} &middot; {{ p.author }}{% endif %}</p>
+      {% endif %}
       <p class="enq-jump"><a href="#query">Have a query on this topic? Send it to the firm &darr;</a></p>
     </div>
     {% if p.faq %}
