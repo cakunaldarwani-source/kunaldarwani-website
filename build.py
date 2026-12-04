@@ -254,6 +254,21 @@ def main():
     for slug, pg in pages.items():
         render("page.html", f"{slug}.html", pg=pg, page_title=pg["title"], description=pg.get("meta_description"), nav=slug)
 
+    # Old-site URLs -> new pages (instant redirect pages; kept out of the sitemap).
+    redirects = {k: v for k, v in load_json("redirects.json").items() if not k.startswith("_")}
+    for old, new in redirects.items():
+        target = f"{base}/{new}".replace("/index.html", "/")
+        stub = (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
+                f'<title>Moved</title><link rel="canonical" href="{target}">'
+                f'<meta http-equiv="refresh" content="0; url={target}">'
+                f'<script>location.replace("{target}")</script></head>'
+                f'<body><p>This page has moved to <a href="{target}">{target}</a>.</p></body></html>')
+        out = DIST / f"{old}.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        if out.exists():
+            raise SystemExit(f"Redirect {old} would overwrite a real page")
+        out.write_text(stub, encoding="utf-8")
+
     # sitemap + RSS
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

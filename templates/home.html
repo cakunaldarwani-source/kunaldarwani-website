@@ -8,7 +8,7 @@
       <h1>Tax, audit, company law and accounting for businesses in India and abroad.</h1>
       <p class="lede">{{ site.firm_name }} is a firm of Chartered Accountants in Agra, Uttar Pradesh. The firm is led by CA. Kunal Darwani and CA. Reet Darwani and works with individuals, proprietors, partnership firms, LLPs, companies, trusts and overseas businesses.</p>
       <div class="intro-actions">
-        <a class="btn" href="services/index.html">View services</a>
+        <a class="btn" href="/services/">View services</a>
         <a class="btn btn-ghost" href="contact.html">Office &amp; contact</a>
       </div>
     </div>
@@ -39,7 +39,7 @@
     <div class="cat-grid">
       {% for c in categories %}
       <div class="cat">
-        <h3><a href="services/index.html#{{ c.slug }}">{{ c.name }}</a></h3>
+        <h3><a href="/services/#{{ c.slug }}">{{ c.name }}</a></h3>
         <ul>
           {% for s in c.services %}<li><a href="services/{{ s.slug }}.html">{{ s.short or s.title }}</a>{% if s.new %} <span class="tag">New</span>{% endif %}</li>{% endfor %}
         </ul>
@@ -106,7 +106,7 @@
   <div class="wrap">
     <div class="section-head">
       <h2>From the Knowledge Centre</h2>
-      <a class="text-link" href="blog/index.html">All articles &rarr;</a>
+      <a class="text-link" href="/blog/">All articles &rarr;</a>
     </div>
     <div class="post-grid">
       {% for p in posts %}

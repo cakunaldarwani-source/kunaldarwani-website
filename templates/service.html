@@ -2,7 +2,7 @@
 {% block content %}
 <section class="page-head">
   <div class="wrap">
-    <p class="crumbs"><a href="../index.html">Home</a> / <a href="index.html">Services</a> / {% for c in categories if c.slug == s.category %}<a href="index.html#{{ c.slug }}">{{ c.name }}</a>{% endfor %}</p>
+    <p class="crumbs"><a href="/">Home</a> / <a href="/services/">Services</a> / {% for c in categories if c.slug == s.category %}<a href="/services/#{{ c.slug }}">{{ c.name }}</a>{% endfor %}</p>
     <h1>{{ s.title }}</h1>
     <p class="lede">{{ s.summary }}</p>
     <p class="agra-office">{{ s.title }} for clients in Agra and across India, from the firm's office at Tajganj, Agra. <a href="#query">Send a query &darr;</a></p>
