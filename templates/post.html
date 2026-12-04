@@ -4,13 +4,28 @@
 <article class="post">
 <section class="page-head post-head">
   <div class="wrap post-grid">
-    <div class="post-main">
+    <div class="post-head-main">
       <p class="crumbs"><a href="/">Home</a> / <a href="/blog/">Knowledge Centre</a>{% if p.service_obj %} / <a href="../services/{{ p.service_obj.slug }}.html">{{ p.service_obj.title }}</a>{% endif %}</p>
+      <p class="post-kicker"><span class="tag">{{ p.topic }}</span> Knowledge Centre</p>
       <h1>{{ p.title }}</h1>
       {% if p.summary %}<p class="post-lede">{{ p.summary }}</p>{% endif %}
       <p class="meta"><time datetime="{{ p.date }}">{{ p.date_human }}</time> &middot; {{ p.reading_minutes }} min read{% if p.author %} &middot; {% if p.author_slug %}<a href="../partners.html#{{ p.author_slug }}" rel="author">{{ p.author }}</a>{% else %}{{ p.author }}{% endif %}{% endif %}</p>
       <p class="enq-jump"><a href="#query">Have a query on this topic? Send it to the firm &darr;</a></p>
     </div>
+    <aside class="glance" aria-label="Article at a glance">
+      <p class="rail-label">At a glance</p>
+      <dl>
+        <div><dt>Topic</dt><dd>{% if p.service_obj %}<a href="../services/{{ p.service_obj.slug }}.html">{{ p.service_obj.title }}</a>{% else %}{{ p.topic }}{% endif %}</dd></div>
+        <div><dt>Published</dt><dd>{{ p.date_human }}</dd></div>
+        {% if p.updated and p.updated|string != p.date|string %}<div><dt>Updated</dt><dd>{{ p.updated }}</dd></div>{% endif %}
+        <div><dt>Reading time</dt><dd>{{ p.reading_minutes }} minutes</dd></div>
+        <div><dt>Covers</dt><dd>{{ p.toc|length }} sections{% if p.faq %} &middot; {{ p.faq|length }} FAQs{% endif %}</dd></div>
+      </dl>
+      <div class="glance-go">
+        {% if p.toc %}<a class="btn btn-small" href="#{{ p.toc[0].id }}">Start reading</a>{% endif %}
+        {% if p.faq %}<a class="btn btn-small btn-ghost" href="#faq">FAQs</a>{% endif %}
+      </div>
+    </aside>
   </div>
 </section>
 

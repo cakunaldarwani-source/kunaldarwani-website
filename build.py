@@ -179,6 +179,12 @@ def main():
                         key=lambda q: len(mine & _words(q)), reverse=True)
         p["related"] = (same + others)[:5]
         # Latest articles (excluding this one and anything already in related)
+        try:
+            from scripts.make_social_image import TOPIC as _TOPIC
+            _svc = str(p.get("service") or "")
+            p["topic"] = next((v for k, v in _TOPIC if k in _svc or k in p["slug"]), "Compliance")
+        except Exception:
+            p["topic"] = "Compliance"
         p["recent"] = [q for q in posts if q is not p and q not in p["related"][:4]][:4]
         i = posts.index(p)
         p["newer"] = posts[i - 1] if i > 0 else None
