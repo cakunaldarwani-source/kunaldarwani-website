@@ -479,3 +479,5 @@ address { font-style: normal; }
 .more-list a:hover { text-decoration: underline; }
 .rail-all { display: inline-block; margin-top: var(--s3); }
 @media (max-width: 560px) { .more-list li { grid-template-columns: 1fr; gap: 2px; } }
+/* Article pages: menu bar spans the same width as the three article columns */
+@media (min-width: 1180px) { .is-article .masthead-row { max-width: calc(83rem + 8vw); } }

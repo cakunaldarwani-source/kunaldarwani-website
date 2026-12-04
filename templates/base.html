@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="{{ rel }}static/css/site.css?v={{ asset_v }}">
 <link rel="alternate" type="application/rss+xml" title="Knowledge Centre" href="{{ rel }}blog/feed.xml">
 </head>
-<body>
+<body{% if og_type == "article" %} class="is-article"{% endif %}>
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="gate-bar" id="gate" role="region" aria-label="Disclaimer" hidden>
