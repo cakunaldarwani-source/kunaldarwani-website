@@ -24,7 +24,7 @@
   // Compliance dates: hide past items on home ledger, dim them in the calendar table.
   var today = new Date(); today.setHours(0, 0, 0, 0);
   function d(s) { var p = s.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
-  document.querySelectorAll('.ledger-list').forEach(function (list) {
+  document.querySelectorAll('.ledger-list, .mini-ledger').forEach(function (list) {
     var n = +list.getAttribute('data-upcoming') || 6, shown = 0;
     list.querySelectorAll('li').forEach(function (li) {
       var future = d(li.getAttribute('data-date')) >= today;
@@ -195,4 +195,32 @@
         .then(function () { go.disabled = false; go.textContent = "Send query"; });
     });
   });
+})();
+
+// Article side rails: copy link, highlight the current section in "On this page"
+(function () {
+  document.querySelectorAll('[data-copy-link]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var u = b.getAttribute('data-copy-link'), t = b.textContent;
+      var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = t; }, 1600); };
+      if (navigator.clipboard) { navigator.clipboard.writeText(u).then(done, function () {}); }
+    });
+  });
+  var toc = document.querySelector('.rail-toc');
+  if (!toc) return;
+  if (window.matchMedia('(max-width: 1179px)').matches) toc.removeAttribute('open');
+  var links = {}, heads = [];
+  toc.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    var h = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
+    if (h) { links[h.id] = a; heads.push(h); }
+  });
+  if (!('IntersectionObserver' in window) || !heads.length) return;
+  var cur = null;
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) cur = e.target.id; });
+    if (!cur) return;
+    toc.querySelectorAll('a.is-on').forEach(function (a) { a.classList.remove('is-on'); });
+    links[cur] && links[cur].classList.add('is-on');
+  }, { rootMargin: '-90px 0px -70% 0px' });
+  heads.forEach(function (h) { io.observe(h); });
 })();

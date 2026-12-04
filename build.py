@@ -40,6 +40,8 @@ def parse_md(path: Path):
     meta.setdefault("slug", path.stem)
     meta["html"] = html
     meta["reading_minutes"] = max(1, round(words / 200))
+    # "On this page" list for the article side rail (H2 headings only)
+    meta["toc"] = [{"id": t["id"], "name": t["name"]} for t in getattr(MD, "toc_tokens", []) if t.get("level") == 2]
     return meta
 
 
@@ -176,6 +178,8 @@ def main():
         others = sorted((q for q in posts if q is not p and q not in same),
                         key=lambda q: len(mine & _words(q)), reverse=True)
         p["related"] = (same + others)[:5]
+        # Latest articles (excluding this one and anything already in related)
+        p["recent"] = [q for q in posts if q is not p and q not in p["related"][:4]][:4]
         i = posts.index(p)
         p["newer"] = posts[i - 1] if i > 0 else None
         p["older"] = posts[i + 1] if i + 1 < len(posts) else None
@@ -203,7 +207,8 @@ def main():
             article["image"] = og_image
         except Exception as e:  # never break the site build over an image
             print(f"  social image skipped for {p['slug']}: {e}")
-        render("post.html", f"blog/{p['slug']}.html", 1, p=p, page_title=p.get("seo_title") or p["title"],
+        render("post.html", f"blog/{p['slug']}.html", 1, p=p, compliance=compliance,
+               author_obj=partners_by_name.get(p.get("author")), page_title=p.get("seo_title") or p["title"],
                description=desc, nav="blog", og_type="article", schema=article, og_image=og_image,
                extra_schema=[faq_schema] if faq_schema else None,
                lastmod=str(p.get("updated") or p["date"]))

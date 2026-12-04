@@ -1,38 +1,146 @@
 {% extends "base.html" %}
 {% block content %}
-<article>
-<section class="page-head">
-  <div class="wrap narrow">
-    <p class="crumbs"><a href="/">Home</a> / <a href="/blog/">Knowledge Centre</a></p>
-    <h1>{{ p.title }}</h1>
-    <p class="meta"><time datetime="{{ p.date }}">{{ p.date_human }}</time> &middot; {{ p.reading_minutes }} min read{% if p.author %} &middot; {% if p.author_slug %}<a href="../partners.html#{{ p.author_slug }}" rel="author">{{ p.author }}</a>{% else %}{{ p.author }}{% endif %}{% endif %}</p>
-    <p class="enq-jump"><a href="#query">Have a query on this topic? Send it to the firm &darr;</a></p>
+{% set post_url = site.base_url ~ "/blog/" ~ p.slug ~ ".html" %}
+<article class="post">
+<section class="page-head post-head">
+  <div class="wrap post-grid">
+    <div class="post-main">
+      <p class="crumbs"><a href="/">Home</a> / <a href="/blog/">Knowledge Centre</a>{% if p.service_obj %} / <a href="../services/{{ p.service_obj.slug }}.html">{{ p.service_obj.title }}</a>{% endif %}</p>
+      <h1>{{ p.title }}</h1>
+      {% if p.summary %}<p class="post-lede">{{ p.summary }}</p>{% endif %}
+      <p class="meta"><time datetime="{{ p.date }}">{{ p.date_human }}</time> &middot; {{ p.reading_minutes }} min read{% if p.author %} &middot; {% if p.author_slug %}<a href="../partners.html#{{ p.author_slug }}" rel="author">{{ p.author }}</a>{% else %}{{ p.author }}{% endif %}{% endif %}</p>
+      <p class="enq-jump"><a href="#query">Have a query on this topic? Send it to the firm &darr;</a></p>
+    </div>
   </div>
 </section>
-<section class="band">
-  <div class="wrap narrow prose">
-    {{ p.html|safe }}
-    {% if p.faq %}
-    <h2 id="faq">Frequently asked questions</h2>
-    <div class="faq">
-      {% for f in p.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+
+<section class="band post-body-band">
+  <div class="wrap post-grid">
+
+    <aside class="post-rail post-rail-l" aria-label="Article navigation">
+      <div class="rail-sticky">
+        {% if p.toc|length > 1 %}
+        <details class="rail-toc" open>
+          <summary>On this page</summary>
+          <ol>
+            {% for t in p.toc %}<li><a href="#{{ t.id }}">{{ t.name }}</a></li>
+            {% endfor %}{% if p.faq %}<li><a href="#faq">Frequently asked questions</a></li>{% endif %}
+          </ol>
+        </details>
+        {% endif %}
+        <div class="rail-share">
+          <p class="rail-label">Share this article</p>
+          <div class="share-row">
+            <a href="https://wa.me/?text={{ (p.title ~ ' ' ~ post_url)|urlencode }}" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp</a>
+            <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ post_url|urlencode }}" target="_blank" rel="noopener" aria-label="Share on LinkedIn">LinkedIn</a>
+            <button type="button" data-copy-link="{{ post_url }}">Copy link</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="post-main prose">
+      {{ p.html|safe }}
+      {% if p.faq %}
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq">
+        {% for f in p.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </div>
+
+    <aside class="post-rail post-rail-r" aria-label="About this article">
+      <div class="rail-flow">
+        {% if author_obj %}
+        <div class="rail-card rail-author">
+          <p class="rail-label">Written by</p>
+          <div class="author-row">
+            {% if author_obj.photo %}<img src="../{{ author_obj.photo }}" alt="{{ author_obj.name }}" width="48" height="48">{% else %}<span class="author-init" aria-hidden="true">{{ author_obj.initials }}</span>{% endif %}
+            <div>
+              <a class="author-name" href="../partners.html#{{ author_obj.slug }}">{{ author_obj.name }}</a>
+              <span class="author-q">{{ author_obj.designation }}{% if author_obj.qualifications %} &middot; {{ author_obj.qualifications }}{% endif %}</span>
+            </div>
+          </div>
+          <p class="small">{{ site.firm_name }}, {{ site.firm_type }}, Agra</p>
+        </div>
+        {% endif %}
+
+        {% if p.related %}
+        <div class="rail-card rail-related">
+          <p class="rail-label">Related reading</p>
+          <ul>{% for r in p.related[:4] %}<li><a href="{{ r.slug }}.html">{{ r.title }}</a><span>{{ r.date_human }}</span></li>{% endfor %}</ul>
+        </div>
+        {% endif %}
+        {% if p.recent %}
+        <div class="rail-card rail-related">
+          <p class="rail-label">Recent articles</p>
+          <ul>{% for r in p.recent %}<li><a href="{{ r.slug }}.html">{{ r.title }}</a><span>{{ r.date_human }}</span></li>{% endfor %}</ul>
+          <a class="text-link small rail-all" href="./">All articles &rarr;</a>
+        </div>
+        {% endif %}
+      </div>
+      <div class="rail-sticky">
+        <div class="rail-card rail-ask">
+          <p class="rail-label">Query on this topic?</p>
+          <p>Send your question to the firm. A reply comes during office hours.</p>
+          <a class="btn btn-small" href="#query">Send a query</a>
+        </div>
+
+        <div class="rail-card rail-dates">
+          <p class="rail-label">Upcoming due dates</p>
+          <ol class="mini-ledger" data-upcoming="3">
+            {% for it in compliance["items"] %}
+            <li data-date="{{ it.date }}"><time datetime="{{ it.date }}">{{ it.date[8:10] }}<small>{{ ['','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][it.date[5:7]|int] }}</small></time><span><b>{{ it.law }}</b>{{ it.what }}</span></li>
+            {% endfor %}
+          </ol>
+          <a class="text-link small" href="../compliance-calendar.html">Full compliance calendar &rarr;</a>
+        </div>
+
+      </div>
+    </aside>
+
+  </div>
+</section>
+
+<section class="band more-band">
+  <div class="wrap">
+    {% if p.related %}
+    <div class="section-head"><h2>Related articles</h2><p>More on {{ p.service_obj.title if p.service_obj else "this topic" }} and connected subjects.</p></div>
+    <div class="more-grid">
+      {% for r in p.related[:3] %}<a class="more-card" href="{{ r.slug }}.html">
+        <span class="more-date">{{ r.date_human }} &middot; {{ r.reading_minutes }} min read</span>
+        <h3>{{ r.title }}</h3>
+        {% if r.summary %}<p>{{ r.summary|truncate(150) }}</p>{% endif %}
+        <span class="more-go">Read article &rarr;</span>
+      </a>
       {% endfor %}
     </div>
     {% endif %}
+    {% if p.recent %}
+    <div class="section-head more-recent-head"><h2>Recent articles</h2><a class="text-link" href="./">All articles in the Knowledge Centre &rarr;</a></div>
+    <ul class="more-list">
+      {% for r in p.recent %}<li><time datetime="{{ r.date }}">{{ r.date_human }}</time><a href="{{ r.slug }}.html">{{ r.title }}</a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
   </div>
 </section>
+
 <section class="band enq-section" id="query">
   <div class="wrap">
     {% set enq_page = "/blog/" ~ p.slug ~ ".html" %}{% set enq_service = p.service %}{% set enq_heading = "Have a query on this topic?" %}{% set enq_intro = "If this article raises a question about your own case, send it to the firm. The related service is already selected in the form." %}{% include "_enquiry_panel.html" %}
   </div>
 </section>
+
 <section class="band post-foot-band">
-  <div class="wrap narrow">
+  <div class="wrap">
+    <nav class="post-nav" aria-label="More articles">
+      {% if p.older %}<a class="post-nav-card" href="{{ p.older.slug }}.html"><span>&larr; Previous article</span>{{ p.older.title }}</a>{% else %}<span></span>{% endif %}
+      {% if p.newer %}<a class="post-nav-card is-next" href="{{ p.newer.slug }}.html"><span>Next article &rarr;</span>{{ p.newer.title }}</a>{% endif %}
+    </nav>
     <aside class="post-foot">
       {% if p.service_obj %}<p>Related service: <a href="../services/{{ p.service_obj.slug }}.html">{{ p.service_obj.title }}</a></p>{% endif %}
-      {% if p.related %}<p><strong>Related reading</strong></p>
-      <ul>{% for r in p.related %}<li><a href="{{ r.slug }}.html">{{ r.title }}</a></li>{% endfor %}</ul>{% endif %}
-      {% if p.older or p.newer %}<p class="small">{% if p.older %}Previous article: <a href="{{ p.older.slug }}.html">{{ p.older.title }}</a>{% endif %}{% if p.older and p.newer %}<br>{% endif %}{% if p.newer %}Next article: <a href="{{ p.newer.slug }}.html">{{ p.newer.title }}</a>{% endif %}</p>{% endif %}
       <p class="small">This article is for general information and reflects the law as understood on the date of publication. It is not professional advice. Please read the <a href="../disclaimer.html">disclaimer</a>.</p>
     </aside>
   </div>
