@@ -542,3 +542,5 @@ address { font-style: normal; }
 .qa-more:hover { color: #fff; }
 @media (max-width: 1179px) { .qa { grid-column: 2; } }
 @media (max-width: 860px) { .qa { grid-column: 1; margin-top: var(--s5); } }
+.post-foot-band { padding-top: 0; }
+.post-foot-band .post-foot { margin-top: 0; }
