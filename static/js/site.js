@@ -201,8 +201,8 @@
 (function () {
   document.querySelectorAll('[data-copy-link]').forEach(function (b) {
     b.addEventListener('click', function () {
-      var u = b.getAttribute('data-copy-link'), t = b.textContent;
-      var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = t; }, 1600); };
+      var u = b.getAttribute('data-copy-link'), tip = b.querySelector('.sh-done');
+      var done = function () { if (tip) { tip.hidden = false; setTimeout(function () { tip.hidden = true; }, 1600); } };
       if (navigator.clipboard) { navigator.clipboard.writeText(u).then(done, function () {}); }
     });
   });
