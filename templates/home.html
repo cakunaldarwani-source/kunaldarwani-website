@@ -18,8 +18,10 @@
         <a href="compliance-calendar.html">Full calendar</a>
       </div>
       <ol class="ledger-list" data-upcoming="6">
+        {% set led = namespace(n=0) %}
         {% for it in compliance["items"] %}
-        <li data-date="{{ it.date }}">
+        {% set show = it.date >= build_date and led.n < 6 %}{% if show %}{% set led.n = led.n + 1 %}{% endif %}
+        <li data-date="{{ it.date }}"{% if not show %} hidden{% endif %}>
           <time datetime="{{ it.date }}">{{ it.date[8:10] }}<small>{{ ['','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][it.date[5:7]|int] }}</small></time>
           <span><b>{{ it.law }}</b>{{ it.what }}</span>
         </li>
