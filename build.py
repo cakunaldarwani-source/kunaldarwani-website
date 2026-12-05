@@ -256,7 +256,10 @@ def main():
                "baseSalary": {"@type": "MonetaryAmount", "currency": "INR",
                               "value": {"@type": "QuantitativeValue", "minValue": st["year1"],
                                         "maxValue": st["year2"] + st["single_attempt_bonus"], "unitText": "MONTH"}},
-               "educationRequirements": "CA Intermediate (both groups) and ICITSS", "url": art_url}
+               "educationRequirements": {"@type": "EducationalOccupationalCredential",
+                                         "credentialCategory": "professional certificate"},
+               "qualifications": "Passed both groups of CA Intermediate (ICAI) and completed ICITSS",
+               "url": art_url}
     render("articleship.html", "articleship-in-agra.html", a=art, schema=job, extra_schema=[art_faq],
            page_title="CA Articleship in Agra – Stipend & How to Apply",
            description=(f"CA articleship in Agra with Kunal Darwani & Company, Chartered Accountants: 2-year ICAI New Scheme "
