@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-08 22:27 IST",
+ "updated": "2026-12-10 00:41 IST",
  "items": [
+  {
+   "title": "Second Meeting of Payments Regulatory Board",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162",
+   "date": "2026-12-09",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154",
+   "date": "2026-12-09",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Post Qualification Examination schedule on Diploma on Management and Business Finance (DMBF) - February 2027.",
+   "link": "https://resource.cdn.icai.org/95399exam-aps6929-dmbf-feb2026.pdf",
+   "date": "2026-12-09",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-12-10"
+  },
   {
    "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
    "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
