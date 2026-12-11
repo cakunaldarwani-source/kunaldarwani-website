@@ -20,6 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{{ og_image }}">{% else %}<meta name="twitter:card" content="summary">{% endif %}
 <script type="application/ld+json">{{ jsonld|safe }}</script>
+<script>try{if(localStorage.getItem('kdco-agree')==='1'||sessionStorage.getItem('kdco-agree')==='1')document.documentElement.className+=' kd-agreed'}catch(e){}</script>
 <link rel="preload" href="/static/fonts/plex-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/static/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>{{ inline_css|safe }}</style>
@@ -28,7 +29,7 @@
 <body{% if og_type == "article" %} class="is-article"{% endif %}>
 <a class="skip" href="#main">Skip to content</a>
 
-<div class="gate-bar" id="gate" role="region" aria-label="Disclaimer" hidden>
+<div class="gate-bar" id="gate" role="region" aria-label="Disclaimer">
   <p>This website of {{ site.firm_name }}, Chartered Accountants, follows the ICAI Guidelines on Advertisement and Websites. Its content is general information, not a solicitation or professional advice. <a href="{{ rel }}disclaimer.html">Read the disclaimer</a></p>
   <button type="button" class="btn btn-small" id="gate-agree">OK</button>
 </div>
