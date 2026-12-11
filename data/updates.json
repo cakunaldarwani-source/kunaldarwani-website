@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-11 02:35 IST",
+ "updated": "2026-12-12 03:41 IST",
  "items": [
+  {
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+   "date": "2026-12-10",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+   "date": "2026-12-10",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
+   "date": "2026-12-10",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+   "date": "2026-12-10",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
+   "date": "2026-12-10",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Final Directions on Concentration Norms of RCBs",
+   "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
+   "date": "2026-12-10",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
+   "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
+   "date": "2026-12-10",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+   "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+   "date": "2026-12-10",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-12"
+  },
   {
    "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
    "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
@@ -111,6 +183,15 @@
   },
   {
    "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
+   "date": "2026-12-08",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
    "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
    "date": "2026-12-08",
    "source": "RBI",
@@ -162,6 +243,42 @@
    "label": "ICAI Announcement",
    "kind": "news",
    "first_seen": "2026-12-07"
+  },
+  {
+   "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Standing Liquidity Facility for Primary Dealers",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
   },
   {
    "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
