@@ -1,6 +1,6 @@
 ---
 title: "Income Tax Notice for Cash Deposits: Limits and How to Reply"
-date: '2026-11-28'
+date: '2026-12-05'
 service: income-tax-notices-assessment
 author: CA. Kunal Darwani
 summary: Which cash deposits are reported to the tax department, why they lead to notices, how unexplained cash is taxed, and how to explain the source.

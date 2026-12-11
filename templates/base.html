@@ -21,13 +21,12 @@
 <meta name="twitter:image" content="{{ og_image }}">{% else %}<meta name="twitter:card" content="summary">{% endif %}
 <script type="application/ld+json">{{ jsonld|safe }}</script>
 <script>try{if(localStorage.getItem('kdco-agree')==='1'||sessionStorage.getItem('kdco-agree')==='1')document.documentElement.className+=' kd-agreed'}catch(e){}</script>
-<link rel="preload" href="{{ rel }}static/fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{{ rel }}static/fonts/source-serif-4-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{{ rel }}static/fonts/source-serif-4-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ rel }}static/css/site.css?v={{ asset_v }}">
+<link rel="preload" href="/static/fonts/plex-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/static/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>{{ inline_css|safe }}</style>
 <link rel="alternate" type="application/rss+xml" title="Knowledge Centre" href="{{ rel }}blog/feed.xml">
 </head>
-<body>
+<body{% if og_type == "article" %} class="is-article"{% endif %}>
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="gate-bar" id="gate" role="region" aria-label="Disclaimer">
@@ -37,16 +36,16 @@
 
 <header class="masthead">
   <div class="wrap masthead-row">
-    <a class="wordmark" href="{{ rel }}index.html">
+    <a class="wordmark" href="/">
       <span class="wm-name">{{ site.firm_name }}</span>
       <span class="wm-sub">{{ site.firm_type }}</span>
     </a>
     <nav id="nav" class="nav" aria-label="Main">
-      <a href="{{ rel }}index.html" {% if nav=='home' %}aria-current="page"{% endif %}>Home</a>
+      <a href="/" {% if nav=='home' %}aria-current="page"{% endif %}>Home</a>
       <a href="{{ rel }}about.html" {% if nav=='about' %}aria-current="page"{% endif %}>The Firm</a>
       <a href="{{ rel }}partners.html" {% if nav=='partners' %}aria-current="page"{% endif %}>Partners</a>
-      <a href="{{ rel }}services/index.html" {% if nav=='services' %}aria-current="page"{% endif %}>Services</a>
-      <a href="{{ rel }}blog/index.html" {% if nav=='blog' %}aria-current="page"{% endif %}>Knowledge Centre</a>
+      <a href="/services/" {% if nav=='services' %}aria-current="page"{% endif %}>Services</a>
+      <a href="/blog/" {% if nav=='blog' %}aria-current="page"{% endif %}>Knowledge Centre</a>
       <a href="{{ rel }}updates.html" {% if nav=='updates' %}aria-current="page"{% endif %}>Updates</a>
       <a href="{{ rel }}compliance-calendar.html" {% if nav=='calendar' %}aria-current="page"{% endif %}>Due Dates</a>
       <a href="{{ rel }}careers.html" {% if nav=='careers' %}aria-current="page"{% endif %}>Careers</a>
@@ -75,8 +74,8 @@
     <div>
       <p class="f-head">Site</p>
       <p><a href="{{ rel }}chartered-accountants-in-agra.html">Chartered Accountants in Agra</a><br>
-      <a href="{{ rel }}services/index.html">Services</a><br>
-      <a href="{{ rel }}blog/index.html">Knowledge Centre</a><br>
+      <a href="/services/">Services</a><br>
+      <a href="/blog/">Knowledge Centre</a><br>
       <a href="{{ rel }}updates.html">Latest news &amp; notifications</a><br>
       <a href="{{ rel }}compliance-calendar.html">Compliance calendar</a><br>
       <a href="{{ rel }}careers.html">Careers</a><br>

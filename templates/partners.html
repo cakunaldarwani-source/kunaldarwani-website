@@ -2,7 +2,7 @@
 {% block content %}
 <section class="page-head">
   <div class="wrap">
-    <p class="crumbs"><a href="index.html">Home</a> / Partners</p>
+    <p class="crumbs"><a href="/">Home</a> / Partners</p>
     <h1>Partners</h1>
   </div>
 </section>
@@ -11,7 +11,7 @@
     {% for p in site.partners %}
     <article class="partner" id="{{ p.slug }}">
       <div class="partner-photo">
-        {% if p.photo %}<img src="{{ p.photo }}" alt="Passport-size photograph of {{ p.name }}" width="150" height="190">{% else %}<span class="avatar avatar-lg" aria-hidden="true">{{ p.initials }}</span>{% endif %}
+        {% if p.photo %}<img src="{{ p.photo|replace(".jpg", ".webp") }}" alt="Passport-size photograph of {{ p.name }}" width="150" height="190">{% else %}<span class="avatar avatar-lg" aria-hidden="true">{{ p.initials }}</span>{% endif %}
       </div>
       <div class="partner-body">
         <h2>{{ p.name }}</h2>
@@ -20,6 +20,8 @@
           <div><dt>Qualifications</dt><dd>{{ p.qualifications }}</dd></div>
         </dl>
         <p>{{ p.bio }}</p>
+        {% if p.certifications %}<h3>ICAI certifications</h3>
+        <ul>{% for c in p.certifications %}<li>{{ c }}</li>{% endfor %}</ul>{% endif %}
         <h3>Areas of work</h3>
         <ul>{% for a in p.areas %}<li>{{ a }}</li>{% endfor %}</ul>
       </div>

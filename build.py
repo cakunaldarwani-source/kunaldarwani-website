@@ -40,6 +40,8 @@ def parse_md(path: Path):
     meta.setdefault("slug", path.stem)
     meta["html"] = html
     meta["reading_minutes"] = max(1, round(words / 200))
+    # "On this page" list for the article side rail (H2 headings only)
+    meta["toc"] = [{"id": t["id"], "name": t["name"]} for t in getattr(MD, "toc_tokens", []) if t.get("level") == 2]
     return meta
 
 
@@ -101,8 +103,14 @@ def main():
     enq_json = json.dumps({k: enq[k] for k in ("other", "popular", "items")}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     import hashlib  # cache-busting: links change whenever the CSS/JS changes, so visitors never get a stale stylesheet
     asset_v = hashlib.md5(b"".join((ROOT / "static" / f).read_bytes() for f in ("css/site.css", "js/site.js"))).hexdigest()[:8]
+    # Page speed: the stylesheet (fonts + site.css, lightly minified) is inlined in every page's <head>,
+    # so the first paint does not wait for a separate CSS download (PageSpeed "render-blocking requests").
+    css = (ROOT / "static/css/fonts.css").read_text(encoding="utf-8") + "\n" + (ROOT / "static/css/site.css").read_text(encoding="utf-8")
+    css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    css = re.sub(r"\s+", " ", css)
+    css = re.sub(r"\s*([{};,>])\s*", r"\1", css).replace(";}", "}").replace("</", "<\\/").strip()
     env.globals.update(site=site, categories=cats, year=dt.date.today().year, asset_v=asset_v,
-                       build_date=dt.date.today().isoformat(), enq_json=enq_json)
+                       build_date=dt.date.today().isoformat(), enq_json=enq_json, inline_css=css)
 
     if DIST.exists():
         shutil.rmtree(DIST)
@@ -176,6 +184,14 @@ def main():
         others = sorted((q for q in posts if q is not p and q not in same),
                         key=lambda q: len(mine & _words(q)), reverse=True)
         p["related"] = (same + others)[:5]
+        # Latest articles (excluding this one and anything already in related)
+        try:
+            from scripts.make_social_image import TOPIC as _TOPIC
+            _svc = str(p.get("service") or "")
+            p["topic"] = next((v for k, v in _TOPIC if k in _svc or k in p["slug"]), "Compliance")
+        except Exception:
+            p["topic"] = "Compliance"
+        p["recent"] = [q for q in posts if q is not p and q not in p["related"][:4]][:4]
         i = posts.index(p)
         p["newer"] = posts[i - 1] if i > 0 else None
         p["older"] = posts[i + 1] if i + 1 < len(posts) else None
@@ -203,7 +219,8 @@ def main():
             article["image"] = og_image
         except Exception as e:  # never break the site build over an image
             print(f"  social image skipped for {p['slug']}: {e}")
-        render("post.html", f"blog/{p['slug']}.html", 1, p=p, page_title=p.get("seo_title") or p["title"],
+        render("post.html", f"blog/{p['slug']}.html", 1, p=p, compliance=compliance,
+               author_obj=partners_by_name.get(p.get("author")), page_title=p.get("seo_title") or p["title"],
                description=desc, nav="blog", og_type="article", schema=article, og_image=og_image,
                extra_schema=[faq_schema] if faq_schema else None,
                lastmod=str(p.get("updated") or p["date"]))
@@ -245,7 +262,10 @@ def main():
                "baseSalary": {"@type": "MonetaryAmount", "currency": "INR",
                               "value": {"@type": "QuantitativeValue", "minValue": st["year1"],
                                         "maxValue": st["year2"] + st["single_attempt_bonus"], "unitText": "MONTH"}},
-               "educationRequirements": "CA Intermediate (both groups) and ICITSS", "url": art_url}
+               "educationRequirements": {"@type": "EducationalOccupationalCredential",
+                                         "credentialCategory": "professional certificate"},
+               "qualifications": "Passed both groups of CA Intermediate (ICAI) and completed ICITSS",
+               "url": art_url}
     render("articleship.html", "articleship-in-agra.html", a=art, schema=job, extra_schema=[art_faq],
            page_title="CA Articleship in Agra – Stipend & How to Apply",
            description=(f"CA articleship in Agra with Kunal Darwani & Company, Chartered Accountants: 2-year ICAI New Scheme "
@@ -253,6 +273,21 @@ def main():
            nav="careers")
     for slug, pg in pages.items():
         render("page.html", f"{slug}.html", pg=pg, page_title=pg["title"], description=pg.get("meta_description"), nav=slug)
+
+    # Old-site URLs -> new pages (instant redirect pages; kept out of the sitemap).
+    redirects = {k: v for k, v in load_json("redirects.json").items() if not k.startswith("_")}
+    for old, new in redirects.items():
+        target = f"{base}/{new}".replace("/index.html", "/")
+        stub = (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
+                f'<title>Moved</title><link rel="canonical" href="{target}">'
+                f'<meta http-equiv="refresh" content="0; url={target}">'
+                f'<script>location.replace("{target}")</script></head>'
+                f'<body><p>This page has moved to <a href="{target}">{target}</a>.</p></body></html>')
+        out = DIST / f"{old}.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        if out.exists():
+            raise SystemExit(f"Redirect {old} would overwrite a real page")
+        out.write_text(stub, encoding="utf-8")
 
     # sitemap + RSS
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',

@@ -1,7 +1,6 @@
 (function () {
   // Disclaimer bar (ICAI): a non-blocking notice at the foot of the screen, shown until the visitor
-  // closes it. It no longer covers the page, so visitors from search can read what they came for.
-  // The bar is visible from the first paint (no pop-in); a tiny script in <head> adds
+  // closes it. The bar is visible from the first paint (no pop-in); a tiny script in <head> adds
   // .kd-agreed to <html> for visitors who have already closed it.
   var gateBtn = document.getElementById('gate-agree');
   if (gateBtn) gateBtn.addEventListener('click', function () {
@@ -11,17 +10,33 @@
 
   // Mobile nav strip: bring the current page's link into view, drop the edge fade at the end.
   var nav = document.getElementById('nav');
+  // Layout is measured only after the page has loaded and in an animation frame, so the browser
+  // is not forced to recalculate layout while the page is still rendering (PageSpeed "forced reflow").
   if (nav) {
-    var cur = nav.querySelector('[aria-current="page"]');
-    if (cur && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = Math.max(0, cur.offsetLeft - nav.offsetLeft - 16);
-    var edge = function () { nav.classList.toggle('at-end', nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 4); };
-    nav.addEventListener('scroll', edge, { passive: true }); edge();
+    var ticking = false;
+    var edge = function () {
+      ticking = false;
+      nav.classList.toggle('at-end', nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 4);
+    };
+    nav.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(edge); } }, { passive: true });
+    var placeNav = function () {
+      requestAnimationFrame(function () {
+        var cur = nav.querySelector('[aria-current="page"]');
+        var sw = nav.scrollWidth, cw = nav.clientWidth;
+        if (cur && sw > cw) {
+          var x = Math.max(0, cur.offsetLeft - nav.offsetLeft - 16);
+          if (x) nav.scrollLeft = x;
+        }
+        edge();
+      });
+    };
+    if (document.readyState === 'complete') placeNav(); else window.addEventListener('load', placeNav);
   }
 
   // Compliance dates: hide past items on home ledger, dim them in the calendar table.
   var today = new Date(); today.setHours(0, 0, 0, 0);
   function d(s) { var p = s.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
-  document.querySelectorAll('.ledger-list').forEach(function (list) {
+  document.querySelectorAll('.ledger-list, .mini-ledger').forEach(function (list) {
     var n = +list.getAttribute('data-upcoming') || 6, shown = 0;
     list.querySelectorAll('li').forEach(function (li) {
       // Already filtered at build time; this only catches dates that passed since the last build.
@@ -193,5 +208,48 @@
         })
         .then(function () { go.disabled = false; go.textContent = "Send query"; });
     });
+  });
+})();
+
+// Article side rails: copy link, highlight the current section in "On this page"
+(function () {
+  document.querySelectorAll('[data-copy-link]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var u = b.getAttribute('data-copy-link'), tip = b.querySelector('.sh-done');
+      var done = function () { if (tip) { tip.hidden = false; setTimeout(function () { tip.hidden = true; }, 1600); } };
+      if (navigator.clipboard) { navigator.clipboard.writeText(u).then(done, function () {}); }
+    });
+  });
+  var toc = document.querySelector('.rail-toc');
+  if (!toc) return;
+  if (window.matchMedia('(max-width: 1179px)').matches) toc.removeAttribute('open');
+  var links = {}, heads = [];
+  toc.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    var h = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
+    if (h) { links[h.id] = a; heads.push(h); }
+  });
+  if (!('IntersectionObserver' in window) || !heads.length) return;
+  var cur = null;
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) cur = e.target.id; });
+    if (!cur) return;
+    toc.querySelectorAll('a.is-on').forEach(function (a) { a.classList.remove('is-on'); });
+    links[cur] && links[cur].classList.add('is-on');
+  }, { rootMargin: '-90px 0px -70% 0px' });
+  heads.forEach(function (h) { io.observe(h); });
+})();
+
+// Quick answers card in the article header: step through the article's FAQs
+(function () {
+  document.querySelectorAll('[data-qa]').forEach(function (box) {
+    var slides = box.querySelectorAll('.qa-slide'), dots = box.querySelectorAll('[data-qa-go]'), num = box.querySelector('[data-qa-n]'), i = 0;
+    function show(k) {
+      i = (k + slides.length) % slides.length;
+      slides.forEach(function (s, n) { s.classList.toggle('is-on', n === i); s.setAttribute('aria-hidden', n === i ? 'false' : 'true'); });
+      dots.forEach(function (d, n) { d.classList.toggle('is-on', n === i); });
+      if (num) num.textContent = i + 1;
+    }
+    box.querySelectorAll('[data-qa-step]').forEach(function (b) { b.addEventListener('click', function () { show(i + (+b.getAttribute('data-qa-step'))); }); });
+    dots.forEach(function (d) { d.addEventListener('click', function () { show(+d.getAttribute('data-qa-go')); }); });
   });
 })();

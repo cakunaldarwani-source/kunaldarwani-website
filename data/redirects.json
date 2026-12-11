@@ -1,0 +1,14 @@
+{
+  "_note": "Old website URLs (before the static site) and the page each now points to. GitHub Pages serves /old-path from old-path.html, so build.py writes a small instant-redirect page at each old path. Google treats an instant meta refresh as a permanent (301) redirect.",
+  "services/accounting-services": "services/accounting-bookkeeping.html",
+  "services/income-tax": "services/income-tax-return.html",
+  "services/company-registration-compliances": "services/company-incorporation.html",
+  "services/audit-assurance": "services/statutory-audit.html",
+  "services/more": "services/",
+  "services/gst": "services/gst-registration.html",
+  "services/iso-certificate": "services/iso-certification.html",
+  "services/intellectual-property-rights": "services/intellectual-property.html",
+  "services/labour-law-registration-compliances": "services/pf-esi-registration.html",
+  "contact-us": "contact.html",
+  "have-a-query": "contact.html"
+}
