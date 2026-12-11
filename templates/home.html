@@ -94,7 +94,7 @@
     <div class="partner-row">
       {% for p in site.partners %}
       <a class="partner-mini" href="partners.html#{{ p.slug }}">
-        {% if p.photo %}<img src="{{ p.photo }}" alt="{{ p.name }}" width="72" height="88">{% else %}<span class="avatar" aria-hidden="true">{{ p.initials }}</span>{% endif %}
+        {% if p.photo %}<img src="{{ p.photo|replace(".jpg", ".webp") }}" alt="{{ p.name }}" width="72" height="88">{% else %}<span class="avatar" aria-hidden="true">{{ p.initials }}</span>{% endif %}
         <span><b>{{ p.name }}</b><br>{{ p.qualifications }}</span>
       </a>
       {% endfor %}

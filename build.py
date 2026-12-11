@@ -103,8 +103,14 @@ def main():
     enq_json = json.dumps({k: enq[k] for k in ("other", "popular", "items")}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     import hashlib  # cache-busting: links change whenever the CSS/JS changes, so visitors never get a stale stylesheet
     asset_v = hashlib.md5(b"".join((ROOT / "static" / f).read_bytes() for f in ("css/site.css", "js/site.js"))).hexdigest()[:8]
+    # Page speed: the stylesheet (fonts + site.css, lightly minified) is inlined in every page's <head>,
+    # so the first paint does not wait for a separate CSS download (PageSpeed "render-blocking requests").
+    css = (ROOT / "static/css/fonts.css").read_text(encoding="utf-8") + "\n" + (ROOT / "static/css/site.css").read_text(encoding="utf-8")
+    css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    css = re.sub(r"\s+", " ", css)
+    css = re.sub(r"\s*([{};,>])\s*", r"\1", css).replace(";}", "}").replace("</", "<\\/").strip()
     env.globals.update(site=site, categories=cats, year=dt.date.today().year, asset_v=asset_v,
-                       build_date=dt.date.today().isoformat(), enq_json=enq_json)
+                       build_date=dt.date.today().isoformat(), enq_json=enq_json, inline_css=css)
 
     if DIST.exists():
         shutil.rmtree(DIST)

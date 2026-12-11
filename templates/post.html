@@ -11,7 +11,7 @@
       {% if p.summary %}<p class="post-lede">{{ p.summary }}</p>{% endif %}
       {% if author_obj %}
       <div class="post-byline">
-        {% if author_obj.photo %}<img src="../{{ author_obj.photo }}" alt="{{ author_obj.name }}" width="64" height="64">{% else %}<span class="author-init" aria-hidden="true">{{ author_obj.initials }}</span>{% endif %}
+        {% if author_obj.photo %}<img src="../{{ author_obj.photo|replace(".jpg", "-sm.webp") }}" alt="{{ author_obj.name }}" width="64" height="64">{% else %}<span class="author-init" aria-hidden="true">{{ author_obj.initials }}</span>{% endif %}
         <div>
           <p class="byline-name">By <a href="../partners.html#{{ author_obj.slug }}" rel="author">{{ author_obj.name }}</a></p>
           <p class="byline-q">{{ author_obj.designation }}, {{ site.firm_name }}{% if author_obj.qualifications %} &middot; {{ author_obj.qualifications }}{% endif %}</p>
@@ -92,7 +92,7 @@
         <div class="rail-card rail-author">
           <p class="rail-label">Written by</p>
           <div class="author-row">
-            {% if author_obj.photo %}<img src="../{{ author_obj.photo }}" alt="{{ author_obj.name }}" width="48" height="48">{% else %}<span class="author-init" aria-hidden="true">{{ author_obj.initials }}</span>{% endif %}
+            {% if author_obj.photo %}<img src="../{{ author_obj.photo|replace(".jpg", "-sm.webp") }}" alt="{{ author_obj.name }}" width="48" height="48" loading="lazy" decoding="async">{% else %}<span class="author-init" aria-hidden="true">{{ author_obj.initials }}</span>{% endif %}
             <div>
               <a class="author-name" href="../partners.html#{{ author_obj.slug }}">{{ author_obj.name }}</a>
               <span class="author-q">{{ author_obj.designation }}{% if author_obj.qualifications %} &middot; {{ author_obj.qualifications }}{% endif %}</span>

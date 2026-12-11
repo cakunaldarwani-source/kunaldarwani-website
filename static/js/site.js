@@ -14,11 +14,27 @@
 
   // Mobile nav strip: bring the current page's link into view, drop the edge fade at the end.
   var nav = document.getElementById('nav');
+  // Layout is measured only after the page has loaded and in an animation frame, so the browser
+  // is not forced to recalculate layout while the page is still rendering (PageSpeed "forced reflow").
   if (nav) {
-    var cur = nav.querySelector('[aria-current="page"]');
-    if (cur && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = Math.max(0, cur.offsetLeft - nav.offsetLeft - 16);
-    var edge = function () { nav.classList.toggle('at-end', nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 4); };
-    nav.addEventListener('scroll', edge, { passive: true }); edge();
+    var ticking = false;
+    var edge = function () {
+      ticking = false;
+      nav.classList.toggle('at-end', nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 4);
+    };
+    nav.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(edge); } }, { passive: true });
+    var placeNav = function () {
+      requestAnimationFrame(function () {
+        var cur = nav.querySelector('[aria-current="page"]');
+        var sw = nav.scrollWidth, cw = nav.clientWidth;
+        if (cur && sw > cw) {
+          var x = Math.max(0, cur.offsetLeft - nav.offsetLeft - 16);
+          if (x) nav.scrollLeft = x;
+        }
+        edge();
+      });
+    };
+    if (document.readyState === 'complete') placeNav(); else window.addEventListener('load', placeNav);
   }
 
   // Compliance dates: hide past items on home ledger, dim them in the calendar table.
