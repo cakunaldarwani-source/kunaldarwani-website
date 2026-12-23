@@ -569,3 +569,16 @@ address { font-style: normal; }
   overflow-wrap: break-word;
 }
 .prose td p, .prose th p { text-align: left; hyphens: manual; }
+
+/* Knowledge Centre search */
+.kc-search { margin-top: var(--s5); max-width: 40rem; }
+.kc-search label { display: block; font-weight: 600; font-size: .92rem; margin-bottom: var(--s2); }
+.kc-box { display: flex; align-items: center; gap: var(--s2); background: #fff; border: 1px solid var(--rule-strong); border-radius: var(--radius); padding: 5px 5px 5px 14px; transition: border-color .15s; }
+.kc-box:focus-within { outline: 2px solid var(--blue-soft); border-color: var(--blue); }
+.kc-box svg { width: 20px; height: 20px; flex: none; fill: none; stroke: var(--muted); stroke-width: 2; stroke-linecap: round; }
+.kc-box input { flex: 1; min-width: 0; height: 42px; border: 0; outline: none; background: transparent; font: 400 1rem/1.4 var(--font-body); color: var(--ink); }
+.kc-box .btn { flex: none; margin: 0; }
+.kc-status { color: var(--muted); margin: 0; }
+#articles { scroll-margin-top: 6rem; }
+.kc-status:empty { display: none; }
+.kc-status button { border: 0; background: none; padding: 0; font: inherit; color: var(--blue); text-decoration: underline; cursor: pointer; }

@@ -5,6 +5,14 @@
     <p class="crumbs"><a href="/">Home</a> / Knowledge Centre</p>
     <h1>Knowledge Centre</h1>
     <p class="lede">Articles and updates on income tax, GST, company law, audit and accounting. New articles are added twice a week.</p>
+    <form class="kc-search" role="search" action="/blog/" method="get" data-kc-search="search.json?v={{ search_v }}">
+      <label for="kc-q">Search articles</label>
+      <div class="kc-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+        <input type="search" id="kc-q" name="q" placeholder="Type a topic, form or section, e.g. GSTR-9" autocomplete="off" maxlength="80" enterkeyhint="search">
+        <button type="submit" class="btn">Search</button>
+      </div>
+    </form>
     <div class="filter" role="group" aria-label="Filter by practice area">
       <button type="button" class="chip is-on" data-filter="all">All</button>
       {% for c in categories %}<button type="button" class="chip" data-filter="{{ c.slug }}">{{ c.name }}</button>{% endfor %}
@@ -12,10 +20,11 @@
   </div>
 </section>
 <section class="band">
-  <div class="wrap">
+  <div class="wrap" id="articles">
+    <p class="kc-status" role="status" data-kc-status></p>
     <div class="post-list">
       {% for p in posts %}
-      <article class="post-row" data-cat="{{ p.service_obj.category if p.service_obj else p.category }}">
+      <article class="post-row" data-slug="{{ p.slug }}" data-cat="{{ p.service_obj.category if p.service_obj else p.category }}">
         <p class="meta"><time datetime="{{ p.date }}">{{ p.date_human }}</time><br>{{ p.reading_minutes }} min read</p>
         <div>
           <h2><a href="{{ p.slug }}.html">{{ p.title }}</a></h2>
