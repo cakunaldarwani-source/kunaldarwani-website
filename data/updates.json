@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-22 18:21 IST",
+ "updated": "2026-12-23 18:01 IST",
  "items": [
+  {
+   "title": "Framework for deployment of funds by Clearing Corporations",
+   "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+   "date": "2026-12-23",
+   "source": "SEBI",
+   "label": "SEBI Circular",
+   "kind": "circular",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
+   "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
+   "date": "2026-12-22",
+   "source": "SEBI",
+   "label": "SEBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-23"
+  },
   {
    "title": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
    "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
@@ -2336,24 +2354,6 @@
    "title": "Commencement of Live Virtual Revisionary Classes (LVRC) for the students of CA Intermediate course appearing in January 2027 Examinations.",
    "link": "https://resource.cdn.icai.org/94364bos-aps6376-lvrc-jan2027.pdf",
    "date": "2026-09-24",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-10-03"
-  },
-  {
-   "title": "Schedule of ISA AT, November 2026",
-   "link": "https://resource.cdn.icai.org/94358exam-aps6372-isa-at-nov2026.pdf",
-   "date": "2026-09-23",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-10-03"
-  },
-  {
-   "title": "Schedule of Intermediate & Foundation Examinations, January 2027.",
-   "link": "https://resource.cdn.icai.org/94359exam-aps6372-stu-iff-jan2027.pdf",
-   "date": "2026-09-23",
    "source": "ICAI",
    "label": "ICAI Announcement",
    "kind": "news",
