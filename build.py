@@ -14,6 +14,7 @@ Content lives in:
   content/pages/*.md      static pages (disclaimer, privacy, about)
 """
 import json, re, shutil, sys, datetime as dt
+from html import unescape
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -63,6 +64,17 @@ def main():
     updates = json.loads(upd_path.read_text(encoding="utf-8")) if upd_path.exists() else {"items": []}
     sum_path = ROOT / "data" / "summaries.json"
     summaries = json.loads(sum_path.read_text(encoding="utf-8")) if sum_path.exists() else {}
+    # Due-date cards: hide past and extra dates in the page itself (the site is rebuilt daily), so the card
+    # does not visibly shrink once site.js runs. site.js still corrects the list if the day has changed.
+    today_ist = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).date().isoformat()
+
+    def upcoming(items, n):
+        left, out = n, []
+        for it in items:
+            show = it["date"] >= today_ist and left > 0
+            left -= show
+            out.append({**it, "hide": not show})
+        return out
     updates["updated_human"] = fmt_date(updates["updated"][:10]) if updates.get("updated") else ""
     for u in updates["items"]:
         u["date_human"] = fmt_date(u["date"])
@@ -110,12 +122,18 @@ def main():
     css = re.sub(r"\s+", " ", css)
     css = re.sub(r"\s*([{};,>])\s*", r"\1", css).replace(";}", "}").replace("</", "<\\/").strip()
     env.globals.update(site=site, categories=cats, year=dt.date.today().year, asset_v=asset_v,
-                       build_date=dt.date.today().isoformat(), enq_json=enq_json, inline_css=css)
+                       build_date=dt.date.today().isoformat(), enq_json=enq_json, inline_css=css, upcoming=upcoming)
 
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir()
     shutil.copytree(ROOT / "static", DIST / "static")
+    try:  # smaller script for visitors; the readable copy stays in static/js
+        import rjsmin
+        js_out = DIST / "static/js/site.js"
+        js_out.write_text(rjsmin.jsmin(js_out.read_text(encoding="utf-8")), encoding="utf-8")
+    except ImportError:
+        print("  rjsmin not installed: site.js published without minifying")
 
     urls = []
     base = site["base_url"].rstrip("/")
@@ -156,7 +174,26 @@ def main():
         # the on-page H1 stays as the plain service name. A service can override with seo_title.
         render("service.html", f"services/{s['slug']}.html", 1, s=s,
                page_title=s.get("seo_title") or f"{s['title']} in Agra", description=s.get("summary"), nav="services")
-    render("blog.html", "blog/index.html", 1, posts=posts, page_title="Knowledge Centre", nav="blog")
+    # Knowledge Centre search: one small word list per article (title, summary, keywords, FAQ and full text),
+    # downloaded only when a visitor uses the search box. Rebuilt on every build, so new articles are included.
+    def _search_words(text):
+        text = unescape(re.sub(r"<[^>]+>", " ", text)).lower()
+        found = set(re.findall(r"[a-z0-9]+", text))
+        found |= {re.sub(r"[^a-z0-9]", "", w) for w in re.findall(r"[a-z0-9]+(?:[-\u2011/][a-z0-9]+)+", text)}  # GSTR-9 -> gstr9
+        found |= {a + b for a, b in re.findall(r"\b([a-z]{2,5}) (\d[a-z0-9]{0,2})\b", text)}  # GSTR 9 -> gstr9
+        return " ".join(sorted(w for w in found if len(w) <= 24))
+    search_index = {}
+    for p in posts:
+        kw = p.get("keywords") or []
+        kw = " ".join(map(str, kw)) if isinstance(kw, list) else str(kw)
+        faq_text = " ".join(f"{f['q']} {f['a']}" for f in p.get("faq") or [])
+        search_index[p["slug"]] = {"k": _search_words(kw),
+                                   "b": _search_words(" ".join([p["title"], p.get("summary") or "", p["html"], faq_text]))}
+    search_json = json.dumps(search_index, ensure_ascii=False, separators=(",", ":"))
+    (DIST / "blog").mkdir(exist_ok=True)
+    (DIST / "blog" / "search.json").write_text(search_json, encoding="utf-8")
+    render("blog.html", "blog/index.html", 1, posts=posts, page_title="Knowledge Centre", nav="blog",
+           search_v=hashlib.md5(search_json.encode("utf-8")).hexdigest()[:8])
     partners_by_name = {x["name"]: x for x in site.get("partners", [])}
 
     def author_schema(name):

@@ -1,6 +1,6 @@
 ---
 title: "Income Tax Notice Reply Format: Structure, Sample and Steps"
-date: '2026-12-12'
+date: '2026-12-19'
 service: income-tax-notices-assessment
 author: CA. Kunal Darwani
 summary: A practical format for replying to an income tax notice, with a sample structure, attachment rules and the steps to submit it on the e-filing portal.

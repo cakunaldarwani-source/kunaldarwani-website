@@ -39,8 +39,8 @@
   document.querySelectorAll('.ledger-list, .mini-ledger').forEach(function (list) {
     var n = +list.getAttribute('data-upcoming') || 6, shown = 0;
     list.querySelectorAll('li').forEach(function (li) {
-      // Already filtered at build time; this only catches dates that passed since the last build.
-      var show = d(li.getAttribute('data-date')) >= today && shown < n;
+      var future = d(li.getAttribute('data-date')) >= today;
+      var show = future && shown < n;
       if (show) shown++;
       if (li.hidden === show) li.hidden = !show;
     });
@@ -61,17 +61,83 @@
     });
   });
 
-  // Blog filter
-  var chips = document.querySelectorAll('.filter [data-filter]');
-  chips.forEach(function (c) {
-    c.addEventListener('click', function () {
-      chips.forEach(function (x) { x.classList.toggle('is-on', x === c); });
-      var f = c.getAttribute('data-filter');
-      document.querySelectorAll('.post-row').forEach(function (r) {
-        r.hidden = !(f === 'all' || r.getAttribute('data-cat') === f);
-      });
+  // Knowledge Centre: search box + category buttons (they work together)
+  var list = document.querySelector('.post-list'), form = document.querySelector('[data-kc-search]');
+  if (list && form) {
+    var chips = document.querySelectorAll('.filter [data-filter]');
+    var input = form.querySelector('input'), status = document.querySelector('[data-kc-status]');
+    var cat = 'all', index = null, loading = null;
+    var words = function (t) { return ' ' + t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); };
+    var joined = function (t) { return (t.toLowerCase().match(/[a-z0-9]+(?:[-\u2011\/][a-z0-9]+)+/g) || []).map(function (w) { return ' ' + w.replace(/[^a-z0-9]/g, ''); }).join(''); };
+    var rows = Array.prototype.map.call(list.querySelectorAll('.post-row'), function (el, i) {
+      var title = el.querySelector('h2').textContent, all = el.textContent;
+      return { el: el, i: i, slug: el.getAttribute('data-slug'), cat: el.getAttribute('data-cat'), title: words(title) + joined(title), card: words(all) + joined(all) };
     });
-  });
+    var skip = /^(a|an|and|are|for|how|in|is|of|on|or|the|to|what|when|which|with)$/;
+
+    // The article word lists are fetched once, the first time the box is used
+    var load = function () {
+      if (!loading) loading = fetch(form.getAttribute('data-kc-search')).then(function (r) { if (!r.ok) throw 0; return r.json(); })
+        .then(function (d) { index = d; if (input.value.trim()) apply(); }).catch(function () { index = {}; });
+    };
+    // "GSTR-9" is looked up as gstr9; "tax-audit" as taxaudit, or else as tax + audit
+    var terms = function (q) {
+      var t = q.toLowerCase().split(/[^a-z0-9\-\u2011\/]+/).map(function (w) {
+        return { one: w.replace(/[^a-z0-9]/g, ''), parts: w.split(/[^a-z0-9]+/).filter(Boolean) };
+      }).filter(function (w) { return w.one; });
+      var main = t.filter(function (w) { return !skip.test(w.one); });
+      return main.length ? main : t;
+    };
+    var hit = function (text, w) {
+      if (/^\d+$/.test(w)) return (text + ' ').indexOf(' ' + w + ' ') > -1;      // numbers: whole number only
+      if (w.length > 3 && /[^s]s$/.test(w)) w = w.slice(0, -1);                   // notices -> notice
+      return text.indexOf(' ' + w) > -1;                                          // words: from the start of a word
+    };
+    var match = function (text, t) { return hit(text, t.one) || (t.parts.length > 1 && t.parts.every(function (p) { return /^[a-z]{2,}$/.test(p) && hit(text, p); })); };
+    var score = function (r, ts) {
+      var x = (index && index[r.slug]) || { k: '', b: '' }, total = 0;
+      for (var n = 0; n < ts.length; n++) {
+        var s = match(r.title, ts[n]) ? 8 : match(' ' + x.k, ts[n]) ? 4 : match(r.card, ts[n]) ? 3 : match(' ' + x.b, ts[n]) ? 1 : 0;
+        if (!s) return 0;
+        total += s;
+      }
+      return total;
+    };
+    var apply = function () {
+      var q = input.value.trim(), ts = terms(q), shown = 0, elsewhere = 0;
+      rows.forEach(function (r) {
+        r.s = q ? (ts.length ? score(r, ts) : 0) : 1;
+        var inCat = cat === 'all' || r.cat === cat;
+        r.el.hidden = !(r.s && inCat);
+        if (r.s) { if (inCat) shown++; else elsewhere++; }
+      });
+      rows.slice().sort(function (a, b) { return b.s - a.s || a.i - b.i; }).forEach(function (r) { list.appendChild(r.el); });
+      status.textContent = '';
+      if (q) {
+        status.textContent = shown ? shown + (shown === 1 ? ' article' : ' articles') + ' found for \u201c' + q + '\u201d. '
+          : 'No article found for \u201c' + q + '\u201d' + (elsewhere ? ' in this category. ' : '. Try fewer or different words. ');
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = !shown && elsewhere ? 'Search all categories' : 'Clear search';
+        b.addEventListener('click', function () { if (shown || !elsewhere) input.value = ''; setCat('all'); input.focus(); });
+        status.appendChild(b);
+      }
+      // Keep the search in the address, so Back from an article returns to the same results
+      try { history.replaceState(null, '', location.pathname + (q ? '?q=' + encodeURIComponent(q) : '')); } catch (e) {}
+    };
+    var setCat = function (f) {
+      cat = f;
+      chips.forEach(function (x) { x.classList.toggle('is-on', x.getAttribute('data-filter') === f); });
+      apply();
+    };
+    chips.forEach(function (c) { c.addEventListener('click', function () { setCat(c.getAttribute('data-filter')); }); });
+    input.addEventListener('focus', load);
+    input.addEventListener('input', function () { load(); apply(); });
+    form.addEventListener('submit', function (e) { e.preventDefault(); load(); apply(); input.blur(); list.parentNode.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+    var q0 = /[?&]q=([^&]*)/.exec(location.search);
+    if (q0) { try { input.value = decodeURIComponent(q0[1].replace(/\+/g, ' ')); } catch (e) {} }
+    if (input.value.trim()) { load(); apply(); }
+  }
 })();
 
 /* "Send a query" form (Contact page): same form as indiansalahkar.com. Leads go to Bitrix24 through

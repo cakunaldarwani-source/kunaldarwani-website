@@ -1,6 +1,393 @@
 {
- "updated": "2026-12-11 02:35 IST",
+ "updated": "2026-12-23 18:01 IST",
  "items": [
+  {
+   "title": "Framework for deployment of funds by Clearing Corporations",
+   "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+   "date": "2026-12-23",
+   "source": "SEBI",
+   "label": "SEBI Circular",
+   "kind": "circular",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
+   "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
+   "date": "2026-12-22",
+   "source": "SEBI",
+   "label": "SEBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "title": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
+   "date": "2026-12-22",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
+   "date": "2026-12-22",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
+   "date": "2026-12-22",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
+   "date": "2026-12-22",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
+   "date": "2026-12-22",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
+   "date": "2026-12-22",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
+   "date": "2026-12-22",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13798&Mode=0",
+   "date": "2026-12-22",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Reserve Bank of India (Payments Banks - Governance) Second Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13797&Mode=0",
+   "date": "2026-12-22",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13796&Mode=0",
+   "date": "2026-12-22",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236",
+   "date": "2026-12-22",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "34 th Meeting of the FSDC Sub-Committee",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233",
+   "date": "2026-12-21",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Schedule of Examinations, May 2027",
+   "link": "https://resource.cdn.icai.org/95537exam-may27announ.pdf",
+   "date": "2026-12-21",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13794&Mode=0",
+   "date": "2026-12-21",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230",
+   "date": "2026-12-21",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
+   "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html",
+   "date": "2026-12-21",
+   "source": "SEBI",
+   "label": "SEBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "171 st Special SLBC Meeting for the State of Rajasthan",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
+   "date": "2026-12-19",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Common Advertisement Code for Specified SEBI Regulated Entities",
+   "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html",
+   "date": "2026-12-18",
+   "source": "SEBI",
+   "label": "SEBI Circular",
+   "kind": "circular",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "title": "Governor’s Interaction with MSMEs and Banks",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214",
+   "date": "2026-12-17",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
+   "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
+   "date": "2026-12-16",
+   "source": "SEBI",
+   "label": "SEBI Circular",
+   "kind": "circular",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
+   "date": "2026-12-15",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0",
+   "date": "2026-12-15",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
+   "date": "2026-12-15",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
+   "date": "2026-12-15",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
+   "date": "2026-12-15",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
+   "date": "2026-12-15",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
+   "date": "2026-12-15",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Swap Facility for FCNR (B) Deposits",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
+   "date": "2026-12-15",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
+   "date": "2026-12-15",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Review of Periodic Reporting format for Credit Rating Agencies",
+   "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
+   "date": "2026-12-15",
+   "source": "SEBI",
+   "label": "SEBI Circular",
+   "kind": "circular",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
+   "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
+   "date": "2026-12-15",
+   "source": "SEBI",
+   "label": "SEBI Circular",
+   "kind": "circular",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+   "date": "2026-12-11",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "27 NBFCs surrender their Certificate of Registration to the RBI",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185",
+   "date": "2026-12-11",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+   "date": "2026-12-10",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+   "date": "2026-12-10",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
+   "date": "2026-12-10",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+   "date": "2026-12-10",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
+   "date": "2026-12-10",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Final Directions on Concentration Norms of RCBs",
+   "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
+   "date": "2026-12-10",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
+   "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
+   "date": "2026-12-10",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+   "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+   "date": "2026-12-10",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-12"
+  },
   {
    "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
    "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
@@ -111,6 +498,15 @@
   },
   {
    "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
+   "date": "2026-12-08",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
    "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
    "date": "2026-12-08",
    "source": "RBI",
@@ -162,6 +558,42 @@
    "label": "ICAI Announcement",
    "kind": "news",
    "first_seen": "2026-12-07"
+  },
+  {
+   "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Standing Liquidity Facility for Primary Dealers",
+   "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+   "date": "2026-12-04",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-12"
   },
   {
    "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
@@ -1922,24 +2354,6 @@
    "title": "Commencement of Live Virtual Revisionary Classes (LVRC) for the students of CA Intermediate course appearing in January 2027 Examinations.",
    "link": "https://resource.cdn.icai.org/94364bos-aps6376-lvrc-jan2027.pdf",
    "date": "2026-09-24",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-10-03"
-  },
-  {
-   "title": "Schedule of ISA AT, November 2026",
-   "link": "https://resource.cdn.icai.org/94358exam-aps6372-isa-at-nov2026.pdf",
-   "date": "2026-09-23",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-10-03"
-  },
-  {
-   "title": "Schedule of Intermediate & Foundation Examinations, January 2027.",
-   "link": "https://resource.cdn.icai.org/94359exam-aps6372-stu-iff-jan2027.pdf",
-   "date": "2026-09-23",
    "source": "ICAI",
    "label": "ICAI Announcement",
    "kind": "news",

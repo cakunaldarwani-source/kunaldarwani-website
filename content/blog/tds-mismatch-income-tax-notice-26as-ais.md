@@ -1,6 +1,6 @@
 ---
 title: "TDS Mismatch Income Tax Notice: Why It Happens and How to Fix It"
-date: '2026-12-05'
+date: '2026-12-13'
 service: income-tax-notices-assessment
 author: CA. Kunal Darwani
 summary: Why TDS claimed in your return may not match Form 26AS or AIS, what the CPC does with the difference, and the steps to get the credit restored.
