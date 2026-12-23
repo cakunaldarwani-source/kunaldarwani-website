@@ -44,7 +44,9 @@
     var n = +list.getAttribute('data-upcoming') || 6, shown = 0;
     list.querySelectorAll('li').forEach(function (li) {
       var future = d(li.getAttribute('data-date')) >= today;
-      if (future && shown < n) { shown++; } else { li.hidden = true; }
+      var show = future && shown < n;
+      if (show) shown++;
+      if (li.hidden === show) li.hidden = !show;
     });
   });
   document.querySelectorAll('.cal tr[data-date]').forEach(function (tr) {

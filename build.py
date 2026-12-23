@@ -64,6 +64,17 @@ def main():
     updates = json.loads(upd_path.read_text(encoding="utf-8")) if upd_path.exists() else {"items": []}
     sum_path = ROOT / "data" / "summaries.json"
     summaries = json.loads(sum_path.read_text(encoding="utf-8")) if sum_path.exists() else {}
+    # Due-date cards: hide past and extra dates in the page itself (the site is rebuilt daily), so the card
+    # does not visibly shrink once site.js runs. site.js still corrects the list if the day has changed.
+    today_ist = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).date().isoformat()
+
+    def upcoming(items, n):
+        left, out = n, []
+        for it in items:
+            show = it["date"] >= today_ist and left > 0
+            left -= show
+            out.append({**it, "hide": not show})
+        return out
     updates["updated_human"] = fmt_date(updates["updated"][:10]) if updates.get("updated") else ""
     for u in updates["items"]:
         u["date_human"] = fmt_date(u["date"])
@@ -111,12 +122,18 @@ def main():
     css = re.sub(r"\s+", " ", css)
     css = re.sub(r"\s*([{};,>])\s*", r"\1", css).replace(";}", "}").replace("</", "<\\/").strip()
     env.globals.update(site=site, categories=cats, year=dt.date.today().year, asset_v=asset_v,
-                       build_date=dt.date.today().isoformat(), enq_json=enq_json, inline_css=css)
+                       build_date=dt.date.today().isoformat(), enq_json=enq_json, inline_css=css, upcoming=upcoming)
 
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir()
     shutil.copytree(ROOT / "static", DIST / "static")
+    try:  # smaller script for visitors; the readable copy stays in static/js
+        import rjsmin
+        js_out = DIST / "static/js/site.js"
+        js_out.write_text(rjsmin.jsmin(js_out.read_text(encoding="utf-8")), encoding="utf-8")
+    except ImportError:
+        print("  rjsmin not installed: site.js published without minifying")
 
     urls = []
     base = site["base_url"].rstrip("/")

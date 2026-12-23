@@ -18,8 +18,8 @@
         <a href="compliance-calendar.html">Full calendar</a>
       </div>
       <ol class="ledger-list" data-upcoming="6">
-        {% for it in compliance["items"] %}
-        <li data-date="{{ it.date }}">
+        {% for it in upcoming(compliance["items"], 6) %}
+        <li data-date="{{ it.date }}"{% if it.hide %} hidden{% endif %}>
           <time datetime="{{ it.date }}">{{ it.date[8:10] }}<small>{{ ['','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][it.date[5:7]|int] }}</small></time>
           <span><b>{{ it.law }}</b>{{ it.what }}</span>
         </li>
@@ -94,7 +94,7 @@
     <div class="partner-row">
       {% for p in site.partners %}
       <a class="partner-mini" href="partners.html#{{ p.slug }}">
-        {% if p.photo %}<img src="{{ p.photo|replace(".jpg", ".webp") }}" alt="{{ p.name }}" width="72" height="88">{% else %}<span class="avatar" aria-hidden="true">{{ p.initials }}</span>{% endif %}
+        {% if p.photo %}<img src="{{ p.photo|replace(".jpg", "-card.webp") }}" alt="{{ p.name }}" width="72" height="88" loading="lazy" decoding="async">{% else %}<span class="avatar" aria-hidden="true">{{ p.initials }}</span>{% endif %}
         <span><b>{{ p.name }}</b><br>{{ p.qualifications }}</span>
       </a>
       {% endfor %}
