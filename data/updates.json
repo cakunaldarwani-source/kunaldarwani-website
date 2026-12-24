@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-23 18:01 IST",
+ "updated": "2026-12-24 18:10 IST",
  "items": [
+  {
+   "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
+   "date": "2026-12-24",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+   "date": "2026-12-24",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+   "date": "2026-12-24",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
+   "date": "2026-12-24",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-24"
+  },
   {
    "title": "Framework for deployment of funds by Clearing Corporations",
    "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
@@ -2345,15 +2381,6 @@
    "title": "Advisory regarding timely completion of statutory compliances in view of the proposed Bank Strike from 28th to 30th September 2026.",
    "link": "https://resource.cdn.icai.org/94389clc-aps6399.pdf",
    "date": "2026-09-25",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-10-03"
-  },
-  {
-   "title": "Commencement of Live Virtual Revisionary Classes (LVRC) for the students of CA Intermediate course appearing in January 2027 Examinations.",
-   "link": "https://resource.cdn.icai.org/94364bos-aps6376-lvrc-jan2027.pdf",
-   "date": "2026-09-24",
    "source": "ICAI",
    "label": "ICAI Announcement",
    "kind": "news",
