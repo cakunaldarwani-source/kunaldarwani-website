@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-24 18:10 IST",
+ "updated": "2026-12-25 17:57 IST",
  "items": [
+  {
+   "title": "Announcement regarding Phase IV of the Peer Review Mandates",
+   "link": "https://resource.cdn.icai.org/95577prbphase4.pdf",
+   "date": "2026-12-24",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-12-25"
+  },
   {
    "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
    "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
@@ -2366,24 +2375,6 @@
    "source": "CBDT",
    "label": "Income Tax Circular",
    "kind": "circular",
-   "first_seen": "2026-10-03"
-  },
-  {
-   "title": "Foreign Exchange Management (Export and Import of Goods and Services) (Amendment) Regulations, 2026",
-   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13714&Mode=0",
-   "date": "2026-09-25",
-   "source": "RBI",
-   "label": "RBI Notification",
-   "kind": "circular",
-   "first_seen": "2026-10-03"
-  },
-  {
-   "title": "Advisory regarding timely completion of statutory compliances in view of the proposed Bank Strike from 28th to 30th September 2026.",
-   "link": "https://resource.cdn.icai.org/94389clc-aps6399.pdf",
-   "date": "2026-09-25",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
    "first_seen": "2026-10-03"
   }
  ]
