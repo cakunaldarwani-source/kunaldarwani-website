@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-27 17:25 IST",
+ "updated": "2026-12-28 20:09 IST",
  "items": [
+  {
+   "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
+   "date": "2026-12-28",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "Report on Trend and Progress of Banking in India 2025-26",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
+   "date": "2026-12-28",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-28"
+  },
   {
    "title": "Announcement regarding Phase IV of the Peer Review Mandates",
    "link": "https://resource.cdn.icai.org/95577prbphase4.pdf",
