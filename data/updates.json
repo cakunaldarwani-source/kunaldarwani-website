@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-30 18:29 IST",
+ "updated": "2026-12-31 18:49 IST",
  "items": [
+  {
+   "title": "Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13819&Mode=0",
+   "date": "2026-12-31",
+   "source": "RBI",
+   "label": "RBI Notification",
+   "kind": "circular",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Data on India’s Invisibles for Second Quarter (July-September) of 2026-27",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64303",
+   "date": "2026-12-31",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Review of Ways and Means Advances to State Governments",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302",
+   "date": "2026-12-31",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "India’s International Investment Position (IIP), September 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64300",
+   "date": "2026-12-31",
+   "source": "RBI",
+   "label": "RBI Press Release",
+   "kind": "news",
+   "first_seen": "2026-12-31"
+  },
   {
    "title": "RBI releases the Financial Stability Report, December 2026",
    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
@@ -146,7 +182,88 @@
    "first_seen": "2026-12-29"
   },
   {
-   "title": "Draft Bank Branch Auditors' Panel (MEF) for the year 2026-27",
+   "title": "24 Dec 2026 Members Announcement regarding Phase IV of the Peer Review Mandates",
+   "link": "https://www.icai.org/announcement-detail?id=legacy-24680",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "21 Dec 2026 Students Schedule of Examinations, May 2027",
+   "link": "https://www.icai.org/announcement-detail?id=legacy-24676",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "09 Dec 2026 Post Qualification Examination schedule on Diploma on Management and Business Finance (DMBF) - February 2027.",
+   "link": "https://www.icai.org/announcement-detail?id=legacy-24644",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "08 Dec 2026 Students Success at CA Exam BoS - Virtual Sessions for students appearing in CA Foundation January 2027 Examination.",
+   "link": "https://www.icai.org/announcement-detail?id=legacy-24637",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "30 Nov 2026 Students Success at CA. Exam - Virtual Sessions for students appearing in CA Intermediate for January 2027 Examinations starting from 15th December, 2026.",
+   "link": "https://www.icai.org/announcement-detail?id=legacy-24626",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "14 Nov 2026 Advanced Integrated Course on Information Technology and Soft Skills (Advanced ICITSS) - Adv. Information Technology Test – Computer Based Mode (CBT)",
+   "link": "https://www.icai.org/announcement-detail?id=legacy-24593",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "21 Oct 2026 Students Foundation Course Mock Test Papers Series - I & II for Students appearing in CA Foundation January 2027 Examination.",
+   "link": "https://www.icai.org/announcement-detail?id=a728988b-24a3-484f-8414-bc228c3b9677",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "14 Oct 2026 Students Intermediate Course Mock Test Papers Series - I & Series II for students appearing in CA Intermediate for January 2027 Examinations.",
+   "link": "https://www.icai.org/announcement-detail?id=166c9f0c-cc6d-49a7-a8f7-880a447a321a",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Announcement Archives →",
+   "link": "https://www.icai.org/post/announcements-archives",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "28 Dec 2026 Members Draft Bank Branch Auditors' Panel (MEF) for the year 2026-27",
    "link": "https://www.icai.org/post/mefp2026-27",
    "date": "2026-12-28",
    "source": "ICAI",
@@ -155,7 +272,7 @@
    "first_seen": "2026-12-29"
   },
   {
-   "title": "Announcement regarding Peer Review Guidelines 2026",
+   "title": "28 Dec 2026 Members Announcement regarding Peer Review Guidelines 2026",
    "link": "https://www.icai.org/post/prb-guidelines-2026",
    "date": "2026-12-28",
    "source": "ICAI",
@@ -180,6 +297,87 @@
    "label": "RBI Press Release",
    "kind": "news",
    "first_seen": "2026-12-28"
+  },
+  {
+   "title": "07 Dec 2026 Recruitment of Managing Director in Indian Institute of Insolvency Professionals of ICAI (IIIPI).",
+   "link": "https://www.iiipicai.in/recruitment-of-managing-director/",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "28 Nov 2026 Illustrative Format of the Practitioner's Report on Independent Validation of the process adopted for implementation of Ind AS",
+   "link": "https://www.icai.org/post/asb-aasb-ivr",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "02 Nov 2026 Observations of the candidates on the question papers of November 2026 Final Examination.",
+   "link": "https://www.icai.org/post/final-exam-observation-02112026",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "title": "02 Nov 2026 Exposure draft of ICAI Valuation Standards, 2026 by Insolvency, Bankruptcy and Valuation Standards Board.",
+   "link": "https://www.icai.org/post/ibvsb-exp-draft-02112026",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "title": "01 Nov 2026 Results of the Chartered Accountants Foundation Examination held in September 2026 is likely to be declared by the evening of 6th November 2026.",
+   "link": "https://www.icai.org/post/examfndrsep26",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-11-01"
+  },
+  {
+   "title": "06 Nov 2026 Results of the Chartered Accountants Foundation Examination held in September 2026 declared.",
+   "link": "https://caresults.icai.org/caresult/",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-10-22"
+  },
+  {
+   "title": "16 Oct 2026 ICAI Jan Utsav - National Quiz Competition Winners Announced.",
+   "link": "https://www.icai.org/post/icai-jan-utsav-nqc-winner",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-10-17"
+  },
+  {
+   "title": "14 Oct 2026 Announcement - Last Opportunity for Submission of MEF 2026-27",
+   "link": "https://www.icai.org/post/mef141026n",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-10-15"
+  },
+  {
+   "title": "14 Oct 2026 Results of the Chartered Accountants Intermediate Examination held in September 2026 is likely to be declared by the evening of 22nd October 2026",
+   "link": "https://www.icai.org/post/exam141026r",
+   "date": "2026-12-28",
+   "source": "ICAI",
+   "label": "ICAI Announcement",
+   "kind": "news",
+   "first_seen": "2026-10-14"
   },
   {
    "title": "Announcement regarding Phase IV of the Peer Review Mandates",
@@ -776,15 +974,6 @@
    "first_seen": "2026-12-08"
   },
   {
-   "title": "Recruitment of Managing Director in Indian Institute of Insolvency Professionals of ICAI (IIIPI).",
-   "link": "https://www.iiipicai.in/recruitment-of-managing-director/",
-   "date": "2026-12-07",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-12-07"
-  },
-  {
    "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
    "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
    "date": "2026-12-04",
@@ -1154,15 +1343,6 @@
    "first_seen": "2026-11-30"
   },
   {
-   "title": "Illustrative Format of the Practitioner's Report on Independent Validation of the process adopted for implementation of Ind AS",
-   "link": "https://www.icai.org/post/asb-aasb-ivr",
-   "date": "2026-11-28",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-11-29"
-  },
-  {
    "title": "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
    "link": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html",
    "date": "2026-11-27",
@@ -1496,15 +1676,6 @@
    "first_seen": "2026-11-06"
   },
   {
-   "title": "Results of the Chartered Accountants Foundation Examination held in September 2026 declared.",
-   "link": "https://caresults.icai.org/caresult/",
-   "date": "2026-11-06",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-10-22"
-  },
-  {
    "title": "Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators",
    "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13751&Mode=0",
    "date": "2026-11-05",
@@ -1649,24 +1820,6 @@
    "first_seen": "2026-11-02"
   },
   {
-   "title": "Observations of the candidates on the question papers of November 2026 Final Examination.",
-   "link": "https://www.icai.org/post/final-exam-observation-02112026",
-   "date": "2026-11-02",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "title": "Exposure draft of ICAI Valuation Standards, 2026 by Insolvency, Bankruptcy and Valuation Standards Board.",
-   "link": "https://www.icai.org/post/ibvsb-exp-draft-02112026",
-   "date": "2026-11-02",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-11-02"
-  },
-  {
    "title": "Advisory on Key Changes in the GST Registration Amendment Process",
    "link": "https://www.gst.gov.in/newsandupdates/read/686",
    "date": "2026-11-01",
@@ -1728,15 +1881,6 @@
    "label": "GST Portal Advisory",
    "kind": "news",
    "first_seen": "2026-11-10"
-  },
-  {
-   "title": "Results of the Chartered Accountants Foundation Examination held in September 2026 is likely to be declared by the evening of 6th November 2026.",
-   "link": "https://www.icai.org/post/examfndrsep26",
-   "date": "2026-11-01",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-11-01"
   },
   {
    "title": "Notification No. 139/2026: Income-tax (Eighth Amendment) Rules, 2026 – Rule 189A and Form 112A for merger of registered non-profit organisations",
@@ -1991,15 +2135,6 @@
    "first_seen": "2026-11-10"
   },
   {
-   "title": "ICAI Jan Utsav - National Quiz Competition Winners Announced.",
-   "link": "https://www.icai.org/post/icai-jan-utsav-nqc-winner",
-   "date": "2026-10-16",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-10-17"
-  },
-  {
    "title": "RBI issues Frequently Asked Questions on Foreign Exchange Risk Reserve",
    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63812",
    "date": "2026-10-15",
@@ -2036,15 +2171,6 @@
    "first_seen": "2026-10-15"
   },
   {
-   "title": "Announcement - Last Opportunity for Submission of MEF 2026-27",
-   "link": "https://www.icai.org/post/mef141026n",
-   "date": "2026-10-14",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-10-15"
-  },
-  {
    "title": "Mock Test Papers Series - I & Series II for students appearing in CA Intermediate for January 2027 Examinations.",
    "link": "https://resource.cdn.icai.org/94616bos-sp6524-mtp-jan2027.pdf",
    "date": "2026-10-14",
@@ -2052,15 +2178,6 @@
    "label": "ICAI Announcement",
    "kind": "news",
    "first_seen": "2026-10-15"
-  },
-  {
-   "title": "Results of the Chartered Accountants Intermediate Examination held in September 2026 is likely to be declared by the evening of 22nd October 2026",
-   "link": "https://www.icai.org/post/exam141026r",
-   "date": "2026-10-14",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-10-14"
   },
   {
    "title": "Annual Returns in the form of GSTR-9/9C for FY 2025-26",
@@ -2403,150 +2520,6 @@
    "label": "RBI Notification",
    "kind": "circular",
    "first_seen": "2026-10-04"
-  },
-  {
-   "title": "Invitation for contribution to Question Bank in respect of Advanced Integrated Course on Information Technology and Soft Skills (AICITSS) - Advanced IT test.",
-   "link": "https://www.icai.org/post/icai-exam-announcement-01102026",
-   "date": "2026-10-01",
-   "source": "ICAI",
-   "label": "ICAI Announcement",
-   "kind": "news",
-   "first_seen": "2026-10-06"
-  },
-  {
-   "title": "Non-Resident Deposits - Comprehensive Single Return (NRD-CSR)(R012): Submission under CIMS Sankalan Portal",
-   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13725&Mode=0",
-   "date": "2026-10-01",
-   "source": "RBI",
-   "label": "RBI Notification",
-   "kind": "circular",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "title": "Online submission of Form A2: Removal of limits on amount of remittance",
-   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13724&Mode=0",
-   "date": "2026-10-01",
-   "source": "RBI",
-   "label": "RBI Notification",
-   "kind": "circular",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "title": "Reserve Bank of India (Local Area Banks - Acquisition and Holding of Shares or Voting Rights) Amendment Directions, 2026",
-   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13722&Mode=0",
-   "date": "2026-10-01",
-   "source": "RBI",
-   "label": "RBI Notification",
-   "kind": "circular",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "title": "Reserve Bank of India (Payments Banks - Acquisition and Holding of Shares or Voting Rights) Amendment Directions, 2026",
-   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13721&Mode=0",
-   "date": "2026-10-01",
-   "source": "RBI",
-   "label": "RBI Notification",
-   "kind": "circular",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "title": "Reserve Bank of India (Small Finance Banks - Acquisition and Holding of Shares or Voting Rights) Amendment Directions, 2026",
-   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13720&Mode=0",
-   "date": "2026-10-01",
-   "source": "RBI",
-   "label": "RBI Notification",
-   "kind": "circular",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "title": "Reserve Bank of India (Commercial Banks - Acquisition and Holding of Shares or Voting Rights) Amendment Directions, 2026",
-   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13719&Mode=0",
-   "date": "2026-10-01",
-   "source": "RBI",
-   "label": "RBI Notification",
-   "kind": "circular",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "title": "Consolidation/ Review of instructions issued on currency management matters – Withdrawal of Circulars/ Guidelines",
-   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13718&Mode=0",
-   "date": "2026-10-01",
-   "source": "RBI",
-   "label": "RBI Notification",
-   "kind": "circular",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "title": "Cassette - Swaps in ATMs",
-   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13717&Mode=0",
-   "date": "2026-10-01",
-   "source": "RBI",
-   "label": "RBI Notification",
-   "kind": "circular",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "title": "Master Circular - Credit Facilities to Scheduled Castes (SCs) & Scheduled Tribes (STs)",
-   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13716&Mode=0",
-   "date": "2026-10-01",
-   "source": "RBI",
-   "label": "RBI Notification",
-   "kind": "circular",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "title": "Indicative Calendar of Market borrowings by State Governments/ Union Territories for the Quarter October – December 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63715",
-   "date": "2026-10-01",
-   "source": "RBI",
-   "label": "RBI Press Release",
-   "kind": "news",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "title": "RBI issues Amendment Directions on ‘Simplified approval process for subsequent acquisitions of major shareholding in a banking company by mutual funds, insurance companies and p…",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63711",
-   "date": "2026-10-01",
-   "source": "RBI",
-   "label": "RBI Press Release",
-   "kind": "news",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "title": "Advisory on 'Multistate Registration' Facility for GST Registration",
-   "link": "https://www.gst.gov.in/newsandupdates/read/674",
-   "date": "2026-10-01",
-   "source": "GST",
-   "label": "GST Portal Advisory",
-   "kind": "news",
-   "first_seen": "2026-10-03"
-  },
-  {
-   "title": "Gross and Net GST revenue collections for the month of September, 2026",
-   "link": "https://www.gst.gov.in/newsandupdates/read/673",
-   "date": "2026-10-01",
-   "source": "GST",
-   "label": "GST Portal Advisory",
-   "kind": "news",
-   "first_seen": "2026-10-03"
-  },
-  {
-   "title": "Display of “investor awareness message(s)” by stock brokers on their trading apps and websites, under Project Jagrook",
-   "link": "https://www.sebi.gov.in/legal/circulars/oct-2026/display-of-investor-awareness-message-s-by-stock-brokers-on-their-trading-apps-and-websites-under-project-jagrook_104858.html",
-   "date": "2026-10-01",
-   "source": "SEBI",
-   "label": "SEBI Circular",
-   "kind": "circular",
-   "first_seen": "2026-10-03"
-  },
-  {
-   "title": "SEBI revamps its “Document Number Verification System”",
-   "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/oct-2026/sebi-revamps-its-document-number-verification-system-_104873.html",
-   "date": "2026-10-01",
-   "source": "SEBI",
-   "label": "SEBI Press Release",
-   "kind": "news",
-   "first_seen": "2026-10-03"
   }
  ]
 }
