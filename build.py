@@ -333,6 +333,8 @@ def main():
     sm.append("</urlset>")
     (DIST / "sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n")
+    # IndexNow ownership file (public by design); same key as scripts/indexnow.py
+    (DIST / "cbecb4000334324190d9cb6e542666af.txt").write_text("cbecb4000334324190d9cb6e542666af")
 
     items = "".join(
         f"<item><title>{escape(p['title'])}</title><link>{base}/blog/{p['slug']}.html</link>"
