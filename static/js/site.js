@@ -1,16 +1,12 @@
 (function () {
   // Disclaimer bar (ICAI): a non-blocking notice at the foot of the screen, shown until the visitor
-  // closes it. It no longer covers the page, so visitors from search can read what they came for.
-  var gate = document.getElementById('gate');
-  var agreed = false;
-  try { agreed = localStorage.getItem('kdco-agree') === '1' || sessionStorage.getItem('kdco-agree') === '1'; } catch (e) {}
-  if (gate && !agreed) {
-    gate.hidden = false;
-    document.getElementById('gate-agree').addEventListener('click', function () {
-      try { localStorage.setItem('kdco-agree', '1'); } catch (e) {}
-      gate.hidden = true;
-    });
-  }
+  // closes it. The bar is visible from the first paint (no pop-in); a tiny script in <head> adds
+  // .kd-agreed to <html> for visitors who have already closed it.
+  var gateBtn = document.getElementById('gate-agree');
+  if (gateBtn) gateBtn.addEventListener('click', function () {
+    try { localStorage.setItem('kdco-agree', '1'); } catch (e) {}
+    document.documentElement.classList.add('kd-agreed');
+  });
 
   // Mobile nav strip: bring the current page's link into view, drop the edge fade at the end.
   var nav = document.getElementById('nav');

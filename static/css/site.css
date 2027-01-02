@@ -234,7 +234,7 @@ address { font-style: normal; }
 
 /* Disclaimer bar (non-blocking) */
 .gate-bar { position: fixed; left: 12px; right: 84px; bottom: 12px; z-index: 90; display: flex; align-items: center; gap: var(--s4); background: var(--sheet); color: var(--ink); border: 1px solid var(--rule); border-left: 4px solid var(--blue); border-radius: 10px; padding: 10px 14px; font-size: .82rem; line-height: 1.45; box-shadow: 0 10px 28px rgba(20, 38, 64, .18); max-width: 52rem; }
-.gate-bar[hidden] { display: none; }
+.gate-bar[hidden], .kd-agreed .gate-bar { display: none; }
 .gate-bar p { margin: 0; }
 .gate-bar a { color: var(--blue); }
 .gate-bar .btn { flex: none; }
